@@ -6,12 +6,8 @@ To change text, edit `build.py` and run `python3 build.py`, which rewrites `site
 
 ## Forms
 
-The forms use Netlify Forms. Turn on form detection in Netlify before the first deploy. Submissions show up in Netlify under Forms: `start`, `audits` and `work-with-me`.
+The forms use Netlify Forms. Turn on form detection in Netlify before the first deploy. Submissions show up in Netlify under Forms: `start`, `audits`, `work-with-me`, `halo` and `answers`.
 
-## When the domain is connected
+## Domain and search
 
-Set `DOMAIN` at the top of `build.py` and run it again. That adds canonical links, `sitemap.xml` and `robots.txt`.
-
-## At launch
-
-Remove the `X-Robots-Tag` block from `netlify.toml`, or search engines will ignore the site.
+The site lives at https://ecommercehacker.com (`DOMAIN` in `build.py`), which sets canonical links, `sitemap.xml` and `robots.txt`. `halo-rule.html` and `answers.html` are kept out of search on purpose.

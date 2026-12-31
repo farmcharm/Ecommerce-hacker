@@ -1,8 +1,2 @@
 [build]
   publish = "site"
-
-# Keeps the draft out of search engines. Remove this block at launch.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"

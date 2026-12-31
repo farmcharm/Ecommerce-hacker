@@ -4,7 +4,7 @@ from halo import HALO,RULE
 from attr import ATTR
 from review import REVIEW
 from qa import QUESTIONS,ANSWERS,BOX
-DOMAIN=""      # e.g. "https://example.com": turns on canonical links and sitemap.xml
+DOMAIN="https://ecommercehacker.com"      # e.g. "https://example.com": turns on canonical links and sitemap.xml
 FORM="/"       # Netlify Forms collects submissions at the site root
 FONT='<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@700&family=Figtree:wght@400;500;700;800&display=swap">'
 def cards(a): return '<div class="list">'+''.join((f'<a class="go" href="{x[2]}.html"><h3>{x[0]}</h3><p>{x[1]}</p></a>' if len(x)>2 else f'<div><h3>{x[0]}</h3><p>{x[1]}</p></div>') for x in a)+'</div>'

@@ -14,7 +14,7 @@ nav a:not(.logo){text-decoration:none;font-weight:500;padding:10px 0}nav a[aria-
 .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero{padding-top:clamp(24px,4vw,56px);overflow:hidden}.hero p{font-size:20px;margin:22px 0 30px}.home{padding-bottom:0}.home .two{align-items:start}
 .btn{display:inline-block;min-height:52px;padding:14px 26px;border:0;border-radius:10px;background:var(--k);color:#fff;font:700 17px/24px Figtree,sans-serif;text-decoration:none;cursor:pointer;margin:0 8px 10px 0}
-.btn:hover{background:#000}.alt{background:none;box-shadow:inset 0 0 0 2px currentColor}.alt:hover{background:rgba(0,0,0,.2)}.bl{background:var(--b)}.bl:hover{background:#2f45d6}
+.btn:hover{background:#000}.alt{background:none;box-shadow:inset 0 0 0 2px currentColor}.alt:hover{background:rgba(0,0,0,.2)}.band:not(.blue):not(.black) .alt{color:var(--k)}.band:not(.blue):not(.black) .alt:hover{background:var(--p)}.bl{background:var(--b)}.bl:hover{background:#2f45d6}
 :focus-visible{outline:3px solid var(--y);outline-offset:3px}
 .stage{position:relative;height:540px;max-width:460px;width:100%;margin:auto}
 .phone{position:absolute;left:50%;top:0;width:290px;height:620px;margin-left:-145px;background:#0a0b0f;border-radius:44px;padding:12px;box-shadow:22px 26px 0 #2f45d6}

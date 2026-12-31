@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js');{const m=document.querySelector('.menu'),n=m.parentNode;m.addEventListener('click',()=>m.setAttribute('aria-expanded',n.classList.toggle('open')));n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');m.setAttribute('aria-expanded','false')}})}
 {
 const Q=(s,r=document)=>[...r.querySelectorAll(s)],store={get(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch{return[]}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 // Audits: tick boxes, live score, remembered in this browser

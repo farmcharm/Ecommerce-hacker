@@ -8,18 +8,17 @@ for(const a of Q('[data-audit]')){
   a.addEventListener('change',()=>{draw();store.set(key,boxes.filter(b=>b.checked).map(b=>b.id))});draw();
 }
 const num=i=>Math.max(0,parseFloat(document.getElementById(i).value)||0),put=(i,v)=>document.getElementById(i).textContent=v,f=n=>Number.isFinite(n)?Math.ceil(n-1e-9).toLocaleString('en-US'):'–',usd=n=>'$'+Math.round(n).toLocaleString('en-US');
-// Revenue gap calculator
+// Growth goal calculator
 if(document.getElementById('g-gap')){
   const go=()=>{const o=num('g-gap')/num('g-aov');put('o-orders',f(o));put('o-day',f(o/num('g-days')));put('o-visits',f(Math.ceil(o-1e-9)/(num('g-cr')/100)))};
   Q('#gapcalc input').forEach(e=>e.addEventListener('input',go));go();
 }
-// Which number moved?
-if(document.getElementById('v1')){
-  const go=()=>{const p=[['Visits','v'],['Share who buy','c'],['Average order','a']].map(([n,k])=>[n,num(k+1)?(num(k+2)/num(k+1)-1)*100:0]),s1=num('v1')*num('c1')/100*num('a1'),s2=num('v2')*num('c2')/100*num('a2'),
-    top=[...p].sort((x,y)=>Math.abs(y[1])-Math.abs(x[1]))[0],max=Math.max(1,...p.map(x=>Math.abs(x[1]))),pc=n=>(n>0?'+':'')+(+n.toFixed(1))+'%';
-    document.getElementById('bars').innerHTML=p.map(([n,v])=>`<div class="row${v<0?' w':''}"><span>${n}</span><span><i style="width:${Math.abs(v)/max*100}%"></i></span><span>${pc(v)}</span></div>`).join('');
-    const ch=s1?+((s2/s1-1)*100).toFixed(1):0;put('verdict',top[1]?`${top[0]} moved most. Sales went from ${usd(s1)} to ${usd(s2)}${ch?`, ${ch<0?'down':'up'} ${Math.abs(ch)}%`:''}.`:'Nothing moved yet. Change a number.')};
-  Q('#moved input').forEach(e=>e.addEventListener('input',go));go();
+// Small gains add up
+if(document.getElementById('n-v')){
+  const go=()=>{const g=['v','c','a'].map(k=>1+num('u-'+k)/100),s1=num('n-v')*num('n-c')/100*num('n-a'),s2=s1*g[0]*g[1]*g[2],m=Math.max(s2,1),row=(n,v,w)=>`<div class="row sales${w}"><span>${n}</span><span><i style="width:${v/m*100}%"></i></span><span>${usd(v)}</span></div>`;
+    document.getElementById('bars').innerHTML=row('Today',s1,' w')+row('After',s2,'');
+    put('verdict',s2>s1?`That’s ${+((s2/s1-1)*100).toFixed(1)}% more, or ${usd(s2-s1)} in extra sales a year.`:'Raise a number to see what happens.')};
+  Q('#grow input').forEach(e=>e.addEventListener('input',go));go();
 }
 // Forms. window.EH_FORM is where they post. Without it, nothing is sent.
 for(const m of Q('form:not(#quiz)'))m.addEventListener('submit',async e=>{
@@ -37,13 +36,13 @@ if(quiz){
   send=async()=>{if(!window.EH_FORM)return false;try{return(await fetch(window.EH_FORM,{method:'POST',body:new URLSearchParams(new FormData(quiz))})).ok}catch{return false}},
   show=n=>{at=n;S.forEach((s,i)=>s.hidden=i!=n);err.textContent='';back.hidden=!n;next.textContent=n?n==S.length-1?'Show my result':'Next':'Start';quiz.querySelector('.prog i').style.width=n/(S.length-1)*100+'%';quiz.querySelector('.count').textContent=n?`Question ${n} of ${S.length-1}`:'Takes about a minute'},
   // First match wins: heading, message, main button, second button
-  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Learn the three numbers first','My course is for stores that already sell, so don’t buy it yet. Start with the free lesson. It shows you what drives sales before you spend on ads.',['Read the free lesson','lesson'],['Try the UX audit','audit-ux']]
-    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with the three numbers behind your sales. They work anywhere you sell.',['Read the free lesson','lesson'],['Size your sales gap','audit-revenue-gap']]
-    :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and without it you’re guessing. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX audit','audit-ux'],['See the visitors audit','audit-visitors']]
+  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Start with the three numbers that grow a store','My course is for stores that already sell, so don’t buy it yet. Start with the free lesson. It shows you what drives sales before you spend on ads.',['Read the free lesson','lesson'],['Try the UX audit','audit-ux']]
+    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with the three numbers behind your sales. They work anywhere you sell.',['Read the free lesson','lesson'],['Set your growth goal','audit-growth-goal']]
+    :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX audit','audit-ux'],['See the visitors audit','audit-visitors']]
     :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the visitors audit','audit-visitors'],['Run the UX audit','audit-ux']]
-    :ch.filter(x=>x!='none').length<2?['You’re leaning on one source of visitors','If it gets expensive or stops working, sales go with it. Work out how many visits you’d need before you add another.',['Size your sales gap','audit-revenue-gap'],['See the course','course']]
-    :d.stage=='mature'?['Look at your last dollar','You have the visitors and the data. Start with the revenue gap checklist to see where the money goes.',['Size your sales gap','audit-revenue-gap'],['Work with me','work-with-me']]
-    :['Fix the store before you buy more visitors','You have several sources of visitors and you know your data. The next gain is probably on the page itself.',['Run the UX audit','audit-ux'],['See the course','course']];
+    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. Set your goal first, so you know how many visits you need from it.',['Set your growth goal','audit-growth-goal'],['See the course','course']]
+    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Set your growth goal, then pick the three moves that get you there.',['Set your growth goal','audit-growth-goal'],['Work with me','work-with-me']]
+    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX audit','audit-ux'],['See the course','course']];
   // "None" and real choices can't both be ticked
   quiz.addEventListener('change',e=>{const t=e.target;if(t.type!='checkbox'||!t.checked)return;const no=v=>v=='none'||v=='nowhere';Q(`[name="${t.name}"]`,quiz).forEach(x=>{if(x!=t&&(no(t.value)||no(x.value)))x.checked=false})});
   back.addEventListener('click',()=>show(at-1));

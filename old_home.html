@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ecommerce Hacker</title>
+<meta name="claude:search" content="Home page for Ecommerce Hacker, an ecommerce education brand. Visitors run a quick website check, see the free audits and the course outline, and join an email list. Blue, black and white landing page with a drawn phone showing store mistakes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@700&family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--b:#425cfb;--k:#111318;--p:#eef0ff;--y:#ffd84a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--k);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px;line-height:1.25}
+p{max-width:62ch}a{color:inherit}
+.logo{font:700 27px/1 Carlito,Calibri,sans-serif;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;padding-bottom:clamp(32px,5vw,64px)}nav .logo{margin-right:auto}
+nav a:not(.logo){text-decoration:none;font-weight:500;padding:10px 0}
+.blue{background:var(--b);color:#fff}.black{background:var(--k);color:#fff}.pale{background:var(--p)}
+.hero{padding-top:20px;padding-bottom:0;overflow:hidden}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .two{align-items:start}.hero p{font-size:20px;margin:22px 0 30px}
+.btn{display:inline-block;min-height:52px;padding:14px 26px;border:0;border-radius:10px;background:var(--k);color:#fff;font:700 17px/24px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#000}.alt{background:none;box-shadow:inset 0 0 0 2px #fff;margin-left:8px}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.stage{position:relative;height:540px;max-width:460px;width:100%;margin:auto}
+.phone{position:absolute;left:50%;top:0;width:290px;height:620px;margin-left:-145px;background:#0a0b0f;border-radius:44px;padding:12px;box-shadow:22px 26px 0 #2f45d6}
+.scr{background:#fff;color:var(--k);height:100%;border-radius:33px;padding:16px;font-size:13px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px}.pic{height:172px;border-radius:12px;background:linear-gradient(#ffe9d6,#ffcfa8);overflow:hidden}
+.pic svg{width:100%;height:100%;display:block}.ln{height:7px;border-radius:4px;background:#dfe2ea;margin:7px 0}
+.pays{display:flex;gap:6px;margin:14px 0}.pays i{flex:1;font-style:normal;text-align:center;border:1.5px solid #c9cedb;border-radius:7px;padding:6px 0;font-weight:700}
+.dim{background:#edeef2;color:#a5a9b5;text-align:center;border-radius:9px;padding:12px;font-weight:700;margin-top:14px}
+.tag{position:absolute;background:var(--y);color:var(--k);font-weight:700;font-size:15px;line-height:1.25;padding:10px 13px;border-radius:10px;width:158px;box-shadow:4px 5px 0 rgba(17,19,24,.3)}
+.lead{font-size:19px;margin-top:16px}
+.checks{list-style:none;margin:0;padding:0;border-top:2px solid var(--k)}.checks li{border-bottom:1px solid #c7cdf5}
+.checks label{display:flex;gap:16px;padding:16px 0;cursor:pointer;font-weight:500;align-items:flex-start}
+.checks input{flex:none;width:26px;height:26px;margin:0;accent-color:var(--b)}
+.score{font-size:clamp(72px,12vw,128px);font-weight:800;line-height:1;color:var(--b);margin:26px 0 8px;letter-spacing:-.04em}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 48px;margin-top:36px}
+.list div{border-top:2px solid currentColor;padding:18px 0 30px}.list p{margin-top:6px;font-size:16px}
+.black .list div{border-color:var(--b)}.black p{color:#c9ccd6}
+.me{font-size:clamp(23px,3vw,34px);line-height:1.3;font-weight:500;max-width:26em;margin-top:22px}
+form{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;max-width:560px}
+form input{flex:1 1 240px;min-height:52px;border:0;border-radius:10px;padding:0 16px;font:17px Figtree,sans-serif;background:#fff;color:var(--k)}
+form label{flex-basis:100%;font-weight:700}#msg{margin-top:14px;font-weight:700;min-height:1.6em}
+footer{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;font-size:15px}footer .logo{margin-right:auto}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.stage{height:500px}}
+@media(max-width:480px){nav{gap:0 18px}nav .logo{flex-basis:100%;margin-bottom:4px}.alt{margin:10px 0 0}.tag{width:132px;font-size:14px}.phone{width:250px;margin-left:-125px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band blue hero"><div class="in">
+<nav><a class="logo" href="#top" id="top">eCommerceHacker</a><a href="#check">Check your site</a><a href="#audits">Free audits</a><a href="#course">The course</a><a href="#about">About</a></nav>
+<div class="two"><div><h1>Your store is losing sales you already paid for</h1>
+<p>You bought the click. Then the buy button was hidden, the shipping cost was a surprise, or the checkout asked for too much. Learn to find those problems and fix them, from someone who has done it for big brands for 18 years.</p>
+<a class="btn" href="#check">Check your site in a minute</a> <a class="btn alt" href="#course">See the course</a></div>
+<div class="stage" role="img" aria-label="A drawn phone showing a store page with three mistakes marked: payment icons that look like buttons, a buy button that blends in, and no shipping cost shown">
+<div class="phone"><div class="scr"><div class="bar"><span>Menu</span><span>Your store</span><span>Cart 1</span></div>
+<div class="pic"><svg viewBox="0 0 230 172"><ellipse cx="118" cy="150" rx="72" ry="9" fill="#e5a673"/><path d="M72 62h84l10 84q1 6-6 6H68q-7 0-6-6z" fill="#2b2f3a"/><path d="M130 62h26l10 84q1 6-6 6h-22z" fill="#1b1e26"/><path d="M92 74V48q0-22 22-22t22 22v26" fill="none" stroke="#6b4a2f" stroke-width="7" stroke-linecap="round"/><rect x="96" y="92" width="36" height="22" rx="4" fill="#c98b56"/></svg></div>
+<h3 style="font-size:17px;margin-top:12px">Everyday bag, $100</h3><div class="ln"></div><div class="ln" style="width:92%"></div><div class="ln" style="width:97%"></div>
+<div class="pays"><i>Card</i><i>Pay</i><i>Later</i></div><div class="ln" style="width:70%"></div><div class="dim">Add to cart</div></div></div>
+<div class="tag" style="right:0;top:52px">No shipping cost anywhere</div><div class="tag" style="left:0;top:366px">These look like buttons. They aren’t.</div><div class="tag" style="right:0;top:424px">The buy button blends in</div>
+</div></div></div></header>
+
+<main><section class="band pale" id="check"><div class="in two"><div><h2>Shop your own store like a stranger</h2><p class="lead">Open your best-selling product on your phone. Tick everything that’s true.</p><div class="score" id="score">0 of 7</div><p id="say" aria-live="polite">Tick the first one that’s true to start.</p></div>
+<ul class="checks" id="list"></ul></div></section>
+
+<section class="band" id="audits"><div class="in"><h2>Free audits you can run this week</h2><p class="lead">Each one is a short checklist. No tools to buy, no login to your store needed from me.</p><div class="list" id="a"></div><p style="margin-top:6px"><a class="btn" href="#join">Send me the audits</a></p></div></section>
+
+<section class="band black" id="course"><div class="in"><h2>The Ecommerce Hacker System</h2><p class="lead">A course you take at your own pace, built for brands that already sell online and want to grow. Eight modules, each ending with something you can use at work.</p><div class="list" id="c"></div><p><a class="btn" style="background:var(--b)" href="#join">Tell me when it opens</a></p></div></section>
+
+<section class="band" id="about"><div class="in"><h2>Hi, I’m Neil</h2><p class="me">Too many people online sell ecommerce advice for a job they’ve never done. I’ve done it for 18 years, for major brands with real budgets, real targets and real bad Novembers.</p><p class="lead">I’ll show you how I think through it: do the math first, fix the website, then pay for more visitors. No secrets and no easy-money promises.</p></div></section>
+
+<section class="band blue" id="join"><div class="in"><h2>Get the free audits</h2><p class="lead">I’ll also tell you when the course opens. Unsubscribe whenever you want.</p>
+<form id="f"><label for="email">Your email</label><input id="email" type="email" autocomplete="email" placeholder="you@yourstore.com" required><button class="btn">Send them</button></form><p id="msg" role="status"></p></div></section></main>
+<footer class="band black" style="padding-block:34px"><a class="logo" href="#top">eCommerceHacker</a><a href="#audits">Free audits</a><a href="#course">The course</a><a href="#about">About</a></footer>
+<script>{
+const $=i=>document.getElementById(i),K=['I can see the buy button without scrolling','The buy button is the first thing my eye goes to','I know the shipping cost before checkout','I can see what’s included and photos from several angles','Nothing looks like a button unless it works like one','I can pay with a wallet, such as Apple Pay or Google Pay','The return policy is easy to find'];
+$('list').innerHTML=K.map((t,i)=>`<li><label><input type="checkbox" id="k${i}"><span>${t}</span></label></li>`).join('');
+const go=()=>{const n=K.filter((_,i)=>$('k'+i).checked).length;$('score').textContent=n+' of 7';$('say').textContent=n==0?'Tick the first one that’s true to start.':n<4?'Fix these before you spend more on ads. Start with the first one you couldn’t tick.':n<7?'Good base. Each one you couldn’t tick is a reason for someone to leave.':'Strong page. Now have someone who has never seen it try to buy, and say nothing.'};
+$('list').addEventListener('change',go);go();
+const L=a=>a.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+$('a').innerHTML=L([['UX Audit','15 checks on what a first-time visitor sees, from landing to buying.'],['Know Your Visitors Audit','Find your real front door, your devices and the traffic that never buys.'],['Checkout Audit','Cut fields, add the right payment methods and stop losing full carts.'],['Shipping and Returns Audit','Can you afford free shipping? Is your return policy helping or hurting?'],['Revenue Gap Checklist','Behind target? Turn the gap into orders per day and pick three moves.']]);
+$('c').innerHTML=L([['The growth math','Three numbers run your store. Know which one moved.'],['User experience','Shop like a stranger and leave with a ranked list of fixes.'],['The tech stack','Which platforms and apps to keep, and what to ask vendors.'],['Getting customers','A budget by channel: search, social, creators and affiliates.'],['Being found','Search, product data, reviews and what AI reads about you.'],['Email and text','Five automatic messages that bring people back.'],['The numbers','One weekly page, compared the right way.'],['Running it at scale','Hiring, agencies, stock, peak season and your next 12 months.']]);
+$('f').addEventListener('submit',e=>{e.preventDefault();$('msg').textContent='This is a preview. Sign-up isn’t connected yet, so nothing was sent.'});
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

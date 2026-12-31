@@ -20,12 +20,41 @@ if(document.getElementById('n-v')){
     put('verdict',s2>s1?`That’s ${+((s2/s1-1)*100).toFixed(1)}% more, or ${usd(s2-s1)} in extra sales a year.`:'Raise a number to see what happens.')};
   Q('#grow input').forEach(e=>e.addEventListener('input',go));go();
 }
+// TikTok halo calculator
+if(document.getElementById('h-b')){
+  const go=()=>{const base=num('h-b')*(1+(parseFloat(document.getElementById('h-s').value)||0)/100),h=num('h-t')-base,k=num('h-k');put('o-h',h>0?usd(h):'$0');put('o-r',h>0&&k?'$'+(h/k).toFixed(2):'–');put('o-rt',h>0?k?'sold elsewhere for every $1 on TikTok Shop':'add TikTok Shop sales to compare':'no halo in these weeks')};
+  Q('#halocalc input').forEach(e=>e.addEventListener('input',go));go();
+}
+// How much of the claimed halo to count
+if(document.getElementById('cut-k')){
+  const go=()=>{const c=num('cut-k')*(num('cut-w')+num('cut-a'));put('cut-c',usd(c));put('cut-l',usd(c*.3));put('cut-o',usd(c*.4))};
+  Q('#cut input').forEach(e=>e.addEventListener('input',go));go();
+}
+// Attribution model comparison: shares of one $100 order
+const am=document.getElementById('am');
+if(am){
+  const steps=['TikTok','Google','Email','Search ad'],decay=[1,2,4,8].map(x=>x/15*100),T=[['Last touch',[0,0,0,100],'The ad looks like your only good channel. TikTok looks worthless.'],['First touch',[100,0,0,0],'TikTok looks like the hero. The ad that closed the sale gets nothing.'],['Equal weight',[25,25,25,25],'Everyone gets a share, so nobody stands out.'],['Time decay',decay,'The ad still wins, but the earlier steps show up. Here each step gets twice as much as the one before.'],['Position based',[40,10,10,40],'TikTok and the ad share the win. Google and email get the rest.']];
+  const go=i=>{document.getElementById('abars').innerHTML=steps.map((s,k)=>`<div class="row"><span>${s}</span><span><i style="width:${T[i][1][k]}%"></i></span><span>$${Math.round(T[i][1][k])}</span></div>`).join('');put('asay',T[i][2]);Q('button',am).forEach((b,k)=>b.setAttribute('aria-pressed',k==i))};
+  am.innerHTML=T.map(t=>`<button type="button">${t[0]}</button>`).join('');Q('button',am).forEach((b,i)=>b.addEventListener('click',()=>go(i)));go(0);
+}
+// Topic boxes: show one topic at a time, and remember the one picked on another page
+const panels=Q('[data-panel]');
+if(panels.length){
+  const pick=(k,go)=>{panels.forEach(p=>p.hidden=p.dataset.panel!=k);Q('.topic[data-topic]').forEach(t=>t.dataset.topic==k?t.setAttribute('aria-current','true'):t.removeAttribute('aria-current'));document.getElementById('q-topic').value=k;if(go)document.getElementById('panels').scrollIntoView()},
+    saved=()=>{try{const k=sessionStorage.getItem('eh-topic');sessionStorage.removeItem('eh-topic');return k}catch{}};
+  const here=()=>document.getElementById('panels').offsetParent;
+  document.addEventListener('click',e=>{const t=e.target.closest('[data-topic]');if(t&&here()){e.preventDefault();pick(t.dataset.topic,true)}});
+  const start=()=>{const k=saved();if(k&&here())pick(k,true)};pick(panels[0].dataset.panel);start();addEventListener('hashchange',()=>setTimeout(start,0));
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-topic]');if(t&&!e.defaultPrevented)try{sessionStorage.setItem('eh-topic',t.dataset.topic)}catch{}});
+for(const a of Q('[data-jump]'))a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump).scrollIntoView()});
 // Forms. window.EH_FORM is where they post. Without it, nothing is sent.
 for(const m of Q('form:not(#quiz)'))m.addEventListener('submit',async e=>{
   e.preventDefault();const msg=m.parentElement.querySelector('.msg'),url=window.EH_FORM;
-  if(!url){msg.textContent='This is a preview. The form isn’t connected yet, so nothing was sent.';return}
+  const next=()=>{if(m.dataset.next)setTimeout(()=>{location.href=window.EH_PREVIEW?'#'+m.dataset.next:m.dataset.next+'.html'},1200)};
+  if(!url){next();msg.textContent='This is a preview. The form isn’t connected yet, so nothing was sent.';return}
   msg.textContent='Sending…';
-  try{const r=await fetch(url,{method:'POST',body:new URLSearchParams(new FormData(m))});if(!r.ok)throw 0;m.reset();msg.textContent=m.dataset.ok}
+  try{const r=await fetch(url,{method:'POST',body:new URLSearchParams(new FormData(m))});if(!r.ok)throw 0;m.reset();msg.textContent=m.dataset.ok;next()}
   catch{msg.textContent='That didn’t go through. Please try again.'}
 });
 // Start here: one question at a time. The email is sent at the first step, the answers at the end.

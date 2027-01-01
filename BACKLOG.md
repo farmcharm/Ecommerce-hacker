@@ -17,7 +17,7 @@ Work from the top. One real improvement a day beats ten small edits. Add what yo
 11. SEO and AI Search page: recheck the linked facts every month, because they change fast.
 
 ## Waiting on Neil
-- Price for the intro class and for audits
+- Price for the intro class
 - The course format, and where Email and Text, The Tech Stack and Running It at Scale belong in his framework
 - A photo or the 90-second video for the Training page
 - Real reviews from people he has helped

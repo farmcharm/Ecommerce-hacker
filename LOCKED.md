@@ -47,7 +47,8 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - The strip of three offers under the homepage photo.
 
 ## Choices
-- The offers: online self-paced classes first. The store audit (paid, by quote) is second. Neil wants high scalability, low touch, hands-off income.
+- The purpose of the whole site (Neil, Jan 1, 2027): "to sell classes people can take and I do virtually nothing. It's repeatable, scalable and doesn't eat into my very limited schedule." Judge every change by that.
+- The store audit stays as an expensive side offer: starts at $750 for 3 to 5 hours of in-depth work, "if not more". Always show the price next to it. It sits below the classes, near the bottom of the homepage.
 - Call them "classes" and the button "Take My Classes". Never "training" (Neil: "people don't really buy training", nobody knows what it means). Always say they are online and self-paced.
 - The class ladder: Intro to Ecommerce (overview of all five parts), then focused ones for people who want more: Acquisition, User Experience. More may follow.
 - Every guide ends with a sign-up for the matching class, with Store Audit second. Each sign-up records the page and class, which shows which class to build first.

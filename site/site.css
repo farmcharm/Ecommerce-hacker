@@ -217,3 +217,4 @@ li::marker{font-variant-numeric:normal}
 /* offers */
 .sell .btn{margin-top:26px}.picks{margin-top:34px}.picks+.btn{margin-top:10px}@media(min-width:700px){.list.picks{grid-template-columns:1fr 1fr}}
 .help{margin-top:26px;font-size:17px}.small{font-size:15px}.sell .lead a,.help a{color:inherit;font-weight:600}.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;flex-basis:100%;margin-bottom:10px}.pickc{margin-top:14px}
+.price{font-family:var(--serif);font-size:clamp(28px,3vw,36px);margin-top:20px}.price+.lead{margin-top:6px}

@@ -18,6 +18,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
 - Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.
 - Training section and coursework, in this order (Neil, Jan 1, 2027): 1 The Foundation (acquisition and website, "The yin and yang of ecommerce success"), 2 Acquisition Channels ("Which ones work, and for what?"), 3 User Experience, which is the website ("How does your product enhance your shopper's life?"), 4 Know Your Data ("Which KPIs matter and reveal opportunities?"), 5 Customer Behavior (heat maps, page depth, dollars per click, rage clicks, friction points). He has not decided what comes after that.
+- Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.
 - The training page topics follow the same order.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."

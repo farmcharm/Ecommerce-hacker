@@ -208,3 +208,5 @@ li::marker{font-variant-numeric:normal}
 .say .yinline{font-family:var(--serif);font-size:clamp(20px,1.9vw,23px);line-height:1.3;color:#f3efe7;text-align:center;margin:20px 0 0}
 .yin p,.offers span{text-wrap:balance}
 .say .first{border-top:1px solid #46423a;padding-top:16px;margin-top:38px}.say .first+.yin{margin-top:22px}.say .yinline+.list{margin-top:30px}
+/* customer intent: distance to shopping */
+.shift{margin-top:36px;max-width:900px}.shift>div{border-top:1px solid var(--l);padding:20px 0 24px}.shift p{color:var(--g);font-size:16px;margin-top:4px}.shift i{display:block;height:14px;margin-top:14px;border-radius:3px;background:#5d8172}.shift>div:last-child i{background:var(--gold)}

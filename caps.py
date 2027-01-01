@@ -5,7 +5,7 @@ import re
 ALSO={'How to build an ecommerce business review','Two ways to learn it','The why behind each one','Free search and AI answers','Three ways to measure it','What to do with it','The slide that holds the room','How to rank what’s next','What no model can see','What goes wrong in most reviews','How to explain it to your boss','What to say when you missed the goal','Five signs you have one','Four words to know first'}
 SMALL=set('a an the and or of to for in on at by with as vs but from per'.split())
 # Short headings that are really sentences, or sit in a list of sentences.
-KEEP={'Growth is three numbers','It’s not about you','Skip the long shots','Keep the losers','Run full weeks','Count the boxes','Then do the math',
+KEEP={'Growth is three numbers','It’s not about you','Skip the long shots','Psychology comes first','Keep the losers','Run full weeks','Count the boxes','Then do the math',
  'You already sell online','You want a shortcut','Don’t stop at the first row','Hi, I’m Neil','Test the fix','Start with these three','Both are dangerous oversimplifications','I’ll audit your store','It’s for you if','Skip it if'}
 def title(t):
     w=t.split(' ');last=len(w)-1

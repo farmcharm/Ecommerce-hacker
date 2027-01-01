@@ -19,9 +19,9 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
 - Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.
-- Questions to Ask page (lesson.html) ends with "Need help figuring these out?" and a Store Audit button, right after the questions.
-- Questions to Ask page (lesson.html): no made-up store table and no "This lesson is free." Neil took both out, and the "High on both. Protect it." tip.
-- Questions to Ask page (lesson.html): the three questions (most visited, most valuable, highest converting), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
+- Where to Start page (lesson.html) ends with "Need help figuring these out?" and a Store Audit button, right after the questions.
+- Where to Start page (lesson.html): no made-up store table and no "This lesson is free." Neil took both out, and the "High on both. Protect it." tip.
+- Where to Start page (lesson.html): the three questions (most visited, most valuable, highest converting), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
 - Tagline he loves, for later use: "Don't hire me to agree with you."
 
@@ -33,8 +33,8 @@ So ask questions that make an owner look at their own store. Don't hand out step
 
 ## Choices
 - The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), and a free page of questions.
-- It is called "Questions to Ask", not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
-- Menu: Questions to Ask, Training, About, Store audit.
+- It is called "Here's Where to Start" on the homepage (Neil's words) and "Where to Start" in the menu, footer and buttons, not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
+- Menu: Where to Start, Training, About, Store audit.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
 - Homepage attribution section: example orders as Google Analytics style paths with arrows. Not the old first touch / last touch chart.
 - Hidden from every list: Growth Goal Calculator, Shipping and Returns Audit.

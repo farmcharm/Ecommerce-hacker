@@ -16,7 +16,7 @@ Work from the top. One real improvement a day beats ten small edits. Add what yo
 
 ## Waiting on Neil
 - Price for audits and one-on-one hours
-- Order of the eight training topics, and the course format
+- The course format, and where Email and Text, The Tech Stack and Running It at Scale belong in his framework
 - A photo or the 90-second video for the Training page
 - Real reviews from people he has helped
 - The sign-up alert problem in Netlify (the `audits` form arrives on the site but no email alert)

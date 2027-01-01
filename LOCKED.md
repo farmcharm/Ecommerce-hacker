@@ -17,6 +17,8 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Line under Ecommerce Training in the offer strip: "Learn the proven framework for success".
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
 - Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.
+- Homepage training section, in this order (Neil's structure): the big picture first, "Acquisition" and "Website" as "The yin and yang of ecommerce success", then User Experience ("How does your product enhance your shopper's life?"), Acquisition Channels ("Which ones work, and for what?"), Know Your Data ("Which KPIs matter and reveal opportunities?"), Customer Behavior (heat maps and rage clicks; his sentence was cut off, so ask him before changing it).
+- The training page topics follow the same order.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.

@@ -3,6 +3,7 @@
 Work from the top. One real improvement a day beats ten small edits. Add what you find; move finished items to Done with the date.
 
 ## Next
+0. FIRST: rework the free guides, one per day. Neil, Jan 1, 2027: "The guides still need work", and he called the Checkout Audit "weird" because it pushed stores to change things that are fine. Start with Checkout Audit, then UX Audit, Visitors Audit, Business Review, A/B Testing, TikTok Halo Effect. For each: question every tip the way a skeptical ecommerce director would, cut anything that is only an opinion or depends on the store, and turn instructions into questions that make owners look at their own store. Keep his own words.
 1. Check every page as a first-time visitor on a phone: what is this, what can I get, what do I do next? Fix what is unclear around the locked parts.
 2. Store audit page: add "What happens after you ask" (you send the form, Neil replies with questions or a quote, he reviews, you get the ranked list). No times or prices until Neil gives them.
 3. The old "audit" tools: check titles and text so nobody thinks Neil reviews stores for free.

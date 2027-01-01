@@ -66,6 +66,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 
 ## Never
+- Tell stores to combine first and last name into one box. Separate boxes are fine.
 - Say "free audits". The store audit costs money. The free pages are "Free Guides".
 - Offer one-on-one sessions, coaching, calls or hourly time. Neil wants income that scales without his time.
 - Call Neil an SEO expert or sell an SEO audit. His words: "I'm not an SEO expert, those experts have very deep knowledge. But I can cover it with tips and highlighting the importance of it."

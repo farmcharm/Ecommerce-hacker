@@ -15,6 +15,7 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
 - Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.
+- Free lesson: no made-up store table. Neil took it out.
 - Free lesson: the three questions (most visited, most valuable, highest converting), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
 - Tagline he loves, for later use: "Don't hire me to agree with you."

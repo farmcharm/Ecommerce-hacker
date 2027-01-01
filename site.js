@@ -8,36 +8,6 @@ for(const a of Q('[data-audit]')){
   const draw=()=>{const n=boxes.filter(b=>b.checked).length;out.textContent=n+' of '+boxes.length;say.textContent=n?says.find(([min])=>n>=min)[1]:'Tick the first one that’s true to start.'};
   a.addEventListener('change',()=>{draw();store.set(key,boxes.filter(b=>b.checked).map(b=>b.id))});draw();
 }
-const num=i=>Math.max(0,parseFloat(document.getElementById(i).value)||0),put=(i,v)=>document.getElementById(i).textContent=v,f=n=>Number.isFinite(n)?Math.ceil(n-1e-9).toLocaleString('en-US'):'–',usd=n=>'$'+Math.round(n).toLocaleString('en-US');
-// Growth goal calculator
-if(document.getElementById('g-gap')){
-  const go=()=>{const o=num('g-gap')/num('g-aov');put('o-orders',f(o));put('o-day',f(o/num('g-days')));put('o-visits',f(Math.ceil(o-1e-9)/(num('g-cr')/100)))};
-  Q('#gapcalc input').forEach(e=>e.addEventListener('input',go));go();
-}
-// Small gains add up
-if(document.getElementById('n-v')){
-  const go=()=>{const g=['v','c','a'].map(k=>1+num('u-'+k)/100),s1=num('n-v')*num('n-c')/100*num('n-a'),s2=s1*g[0]*g[1]*g[2],m=Math.max(s2,1),row=(n,v,w)=>`<div class="row sales${w}"><span>${n}</span><span><i style="width:${v/m*100}%"></i></span><span>${usd(v)}</span></div>`;
-    document.getElementById('bars').innerHTML=row('Today',s1,' w')+row('After',s2,'');
-    put('verdict',s2>s1?`That’s ${+((s2/s1-1)*100).toFixed(1)}% more, or ${usd(s2-s1)} in extra sales a year.`:'Raise a number to see what happens.')};
-  Q('#grow input').forEach(e=>e.addEventListener('input',go));go();
-}
-// TikTok halo calculator
-if(document.getElementById('h-b')){
-  const go=()=>{const base=num('h-b')*(1+(parseFloat(document.getElementById('h-s').value)||0)/100),h=num('h-t')-base,k=num('h-k');put('o-h',h>0?usd(h):'$0');put('o-r',h>0&&k?'$'+(h/k).toFixed(2):'–');put('o-rt',h>0?k?'sold elsewhere for every $1 on TikTok Shop':'add TikTok Shop sales to compare':'no halo in these weeks')};
-  Q('#halocalc input').forEach(e=>e.addEventListener('input',go));go();
-}
-// How much of the claimed halo to count
-if(document.getElementById('cut-k')){
-  const go=()=>{const c=num('cut-k')*(num('cut-w')+num('cut-a'));put('cut-c',usd(c));put('cut-l',usd(c*.3));put('cut-o',usd(c*.4))};
-  Q('#cut input').forEach(e=>e.addEventListener('input',go));go();
-}
-// Attribution model comparison: shares of one $100 order
-const am=document.getElementById('am');
-if(am){
-  const steps=['TikTok','Google','Email','Search ad'],decay=[1,2,4,8].map(x=>x/15*100),T=[['Last touch',[0,0,0,100],'The ad looks like your only good channel. TikTok looks worthless.'],['First touch',[100,0,0,0],'TikTok looks like the hero. The ad that closed the sale gets nothing.'],['Equal weight',[25,25,25,25],'Everyone gets a share, so nobody stands out.'],['Time decay',decay,'The ad still wins, but the earlier steps show up. Here each step gets twice as much as the one before.'],['Position based',[40,10,10,40],'TikTok and the ad share the win. Google and email get the rest.']];
-  const go=i=>{document.getElementById('abars').innerHTML=steps.map((s,k)=>`<div class="row"><span>${s}</span><span><i style="width:${T[i][1][k]}%"></i></span><span>$${Math.round(T[i][1][k])}</span></div>`).join('');put('asay',T[i][2]);Q('button',am).forEach((b,k)=>b.setAttribute('aria-pressed',k==i))};
-  am.innerHTML=T.map(t=>`<button type="button">${t[0]}</button>`).join('');Q('button',am).forEach((b,i)=>b.addEventListener('click',()=>go(i)));go(0);
-}
 // Topic boxes: show one topic at a time, and remember the one picked on another page
 const panels=Q('[data-panel]');
 if(panels.length){
@@ -64,15 +34,15 @@ if(quiz){
   const S=Q('fieldset',quiz),err=quiz.querySelector('.err'),next=document.getElementById('q-next'),back=document.getElementById('q-back');let at=0,sent='';
   const link=(id,t,p)=>{const a=document.getElementById(id);a.textContent=t;a.href=window.EH_PREVIEW?'#'+p:p+'.html'},
   send=async()=>{if(!window.EH_FORM)return false;try{return(await fetch(window.EH_FORM,{method:'POST',body:new URLSearchParams(new FormData(quiz))})).ok}catch{return false}},
-  show=n=>{at=n;S.forEach((s,i)=>s.hidden=i!=n);err.textContent='';back.hidden=!n;next.textContent=n?n==S.length-1?'Show my result':'Next':'Start';quiz.querySelector('.prog i').style.width=n/(S.length-1)*100+'%';quiz.querySelector('.count').textContent=n?`Question ${n} of ${S.length-1}`:'Takes about a minute'},
+  show=n=>{at=n;S.forEach((s,i)=>s.hidden=i!=n);err.textContent='';back.hidden=!n;next.textContent=n?n==S.length-1?'Show My Result':'Next':'Start';quiz.querySelector('.prog i').style.width=n/(S.length-1)*100+'%';quiz.querySelector('.count').textContent=n?`Question ${n} of ${S.length-1}`:'Takes about a minute'},
   // First match wins: heading, message, main button, second button
-  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Start with the three numbers that grow a store','My course is for stores that already sell, so don’t buy it yet. Start with the free lesson. It shows you what drives sales before you spend on ads.',['Read the free lesson','lesson'],['Try the UX audit','audit-ux']]
-    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with the three numbers behind your sales. They work anywhere you sell.',['Read the free lesson','lesson'],['Set your growth goal','audit-growth-goal']]
-    :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX audit','audit-ux'],['See the visitors audit','audit-visitors']]
-    :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the visitors audit','audit-visitors'],['Run the UX audit','audit-ux']]
-    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. Set your goal first, so you know how many visits you need from it.',['Set your growth goal','audit-growth-goal'],['See the course','course']]
-    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Set your growth goal, then pick the three moves that get you there.',['Set your growth goal','audit-growth-goal'],['Work with me','work-with-me']]
-    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX audit','audit-ux'],['See the course','course']];
+  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Learn what each channel does first','My classes are for stores that already sell, so wait on those. Start with the guide to every channel, so you know your options before you spend on ads.',['Digital Channel Overview','ecommerce-marketing-channels'],['Try the UX Audit','audit-ux']]
+    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with what people come to each channel to do.',['Customer Intent','customer-intent'],['Digital Channel Overview','ecommerce-marketing-channels']]
+    :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX Audit','audit-ux'],['See the Visitors Audit','audit-visitors']]
+    :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the Visitors Audit','audit-visitors'],['Run the UX Audit','audit-ux']]
+    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. But what did they come there to do?',['Customer Intent','customer-intent'],['Take My Classes','course']]
+    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Which of your pages are worth the most per visitor?',['Start with These Questions','lesson'],['Store Audit','store-audit']]
+    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX Audit','audit-ux'],['Take My Classes','course']];
   // "None" and real choices can't both be ticked
   quiz.addEventListener('change',e=>{const t=e.target;if(t.type!='checkbox'||!t.checked)return;const no=v=>v=='none'||v=='nowhere';Q(`[name="${t.name}"]`,quiz).forEach(x=>{if(x!=t&&(no(t.value)||no(x.value)))x.checked=false})});
   back.addEventListener('click',()=>show(at-1));
@@ -83,10 +53,18 @@ if(quiz){
     if(!at&&sent!=email.value){sent=email.value;send()}
     if(at<S.length-1){show(at+1);S[at].querySelector('input,textarea').focus({preventScroll:true});return}
     const f=new FormData(quiz),[h,p,a,b]=pick(Object.fromEntries(f),f.getAll('channels'),f.getAll('sell')),big=['80k-800k','over-800k'].includes(f.get('sales')),r=document.getElementById('result'),m=r.querySelector('.msg');
-    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Work with me','work-with-me']:b[1]=='work-with-me'?['See the course','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
+    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Store Audit','store-audit']:b[1]=='store-audit'?['Take My Classes','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
     if(!window.EH_FORM)m.textContent='This is a preview. The form isn’t connected yet, so nothing was sent.';
     else if(!await send())m.textContent='Your answers didn’t reach me, but your result above still works.';
   });show(0);
 }
 for(const a of Q('a[href="#join"]'))a.addEventListener('click',e=>{e.preventDefault();document.getElementById('join').scrollIntoView();document.getElementById('email').focus({preventScroll:true})});
 }
+// "I want this one" ticks that class on the sign-up form.
+document.addEventListener('click',e=>{const a=e.target.closest('[data-class]');if(!a)return;e.preventDefault();const f=document.getElementById('classlist');f.querySelectorAll('input[name=class]').forEach(x=>{if(x.value==a.dataset.class)x.checked=true});f.scrollIntoView()});
+// An audit picked on any page is ticked on the quote form. In the preview all pages are one document.
+{const tick=v=>{const b=[...document.querySelectorAll('input[name=audit]')];if(b.length){b.forEach(x=>x.checked=x.value==v);b[0].dispatchEvent(new Event('change',{bubbles:true}))}return b.length},form=()=>document.getElementById('apply');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(!a)return;if(tick(a.dataset.pick)){if(form().offsetParent){e.preventDefault();form().scrollIntoView()}}else try{sessionStorage.setItem('eh-pick',a.dataset.pick)}catch{}});
+if(form()&&!window.EH_PREVIEW)try{const v=sessionStorage.getItem('eh-pick');if(v){tick(v);sessionStorage.removeItem('eh-pick')}}catch{}}
+// "Pick at least one" for groups of checkboxes
+for(const g of document.querySelectorAll('[data-need]')){const b=[...g.querySelectorAll('input')],f=()=>b[0].setCustomValidity(b.some(x=>x.checked)?'':g.dataset.need);b.forEach(x=>x.addEventListener('change',f));g.closest('form').addEventListener('reset',()=>setTimeout(f));f()}

@@ -19,8 +19,8 @@ MIX=[('Meta or Instagram?','Meta is the company. Instagram and Facebook are its 
 ('SEO or paid search?','Both show up on Google. You earn a spot with SEO. You pay for each click with paid search.'),
 ('Video ads or social videos?','A social video lives in a feed, and people can scroll past it. A streaming ad plays during a show.')]
 CHANNELS=('Ecommerce marketing channels explained simply','What each ecommerce marketing channel does: Meta, TikTok, Google, email, affiliates, streaming video ads and display ads like Criteo.',
-'<section class="band blue hero"><div class="in"><h1>Make sense of ecommerce marketing</h1><p>TikTok, Meta, Google, Criteo, streaming ads. Here’s what each one is, what it’s good at and what to watch out for.</p><a class="btn" href="start.html">Find your next growth move</a></div></section>'
+'<section class="band hero page"><div class="in"><h1>Digital channel overview</h1><p>TikTok, Meta, Google, Criteo, streaming ads. Here’s what each one is, what it’s good at and what to watch out for.</p><a class="btn" href="start.html">Free store quiz</a></div></section>'
 +'<section class="band"><div class="in"><h2>Four words to know first</h2>'+L(WORDS)+'</div></section>'
 +'<section class="band pale"><div class="in"><h2>What each channel does</h2>'+L(CH)+'</div></section>'
 +'<section class="band"><div class="in"><h2>Easy to mix up</h2>'+L(MIX)+'</div></section>'
-+'<section class="band black"><div class="in two"><div><h2>Which ones are right for your store?</h2><p class="lead">You don’t need all of them. The right mix depends on what you sell, who buys it and what you can spend.</p></div><div><a class="btn bl" href="ecommerce-questions.html" data-topic="budget">See the budget questions</a></div></div></section>')
++'<section class="band black"><div class="in two"><div><h2>Which ones are right for your store?</h2><p class="lead">You don’t need all of them. The right mix depends on what you sell, who buys it and what you can spend.</p></div><div><a class="btn bl" href="ecommerce-questions.html" data-topic="budget">Budget questions</a></div></div></section>')

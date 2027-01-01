@@ -21,7 +21,8 @@ def caps(h):
     h=re.sub(r'(<b>)([^<?.:]+)(?=</b><(?:span|small)>|</b>[A-Z][^<]+</span></a>)',always,h)  # offer strip, topics, form choices
     h=re.sub(r'(<h[123][^>]*>)([^<]+)(?=</h[123]>)',lambda m:m[0] if sentence(m[2]) or (len(m[2].split())>4 and m[2] not in ALSO) else always(m),h)
     h=h.replace('>Store audit</span>','>Store Audit</span>').replace('Unlock with your email','Unlock with Your Email').replace('In the paid course','In the Paid Course')
-    h=re.sub(r'((?:<div class="order"><ol>|</li>)<li>)([^<]+)',always,h)                      # homepage paths
+    h=re.sub(r'<div class="order"><ol>.*?</ol>|<div class="paths">.*?</ol></div></div>',lambda b:re.sub(r'(<li>)([^<]+)',always,b[0]),h,flags=re.S)  # paths only, never normal lists
+    h=re.sub(r'(data-l=")([^"]+)',always,h).replace('<legend>Free store quiz','<legend>Free Store Quiz')
     h=re.sub(r'(<th[^>]*>)([^<]+)',always,h)
     h=re.sub(r'(<label(?: class="?field"?)?(?: for="[^"]*")?>)([^<]+)',lambda m:m[0] if sentence(m[2].strip()) or m[2].startswith('Leave') else always(m),h)
     h=re.sub(r'(<label class="opt"><input[^>]*><span>)([^<]+)(?=</span>)',lambda m:m[0] if re.match(r'I[ ’]|It’s|Yes|No,',m[2]) else always(m),h)

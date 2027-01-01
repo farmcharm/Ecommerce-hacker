@@ -6,7 +6,7 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 
 ## Words
 - Homepage headline: "I'm not here to agree with you. But I can teach you what works in ecommerce."
-- Homepage text under it: "Identify what works. Filter out the noise. That's where I come in. I've delivered triple-digit growth for major brands by building their online stores one channel at a time."
+- Homepage text under it: "Identify what works. Filter out the noise. I've delivered triple-digit growth for major brands by building their online stores one channel at a time."
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
 - Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."

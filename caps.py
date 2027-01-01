@@ -2,11 +2,11 @@
 Runs on every page at build time, so new buttons and labels follow the rule by themselves."""
 import re
 # Longer labels that still need capitals, to match the ones beside them.
-ALSO={'Guides and free audits','How to build an ecommerce business review','Two ways to learn it','The why behind each one','Free search and AI answers','Three ways to measure it','What to do with it','The slide that holds the room','How to rank what’s next','What no model can see','What goes wrong in most reviews','How to explain it to your boss','What to say when you missed the goal','Five signs you have one','Four words to know first'}
+ALSO={'Ads and channel mix audit','Analytics and attribution audit','What’s in the intro','Guides and free audits','How to build an ecommerce business review','Two ways to learn it','The why behind each one','Free search and AI answers','Three ways to measure it','What to do with it','The slide that holds the room','How to rank what’s next','What no model can see','What goes wrong in most reviews','How to explain it to your boss','What to say when you missed the goal','Five signs you have one','Four words to know first'}
 SMALL=set('a an the and or of to for in on at by with as vs but from per'.split())
 # Short headings that are really sentences, or sit in a list of sentences.
 KEEP={'Growth is three numbers','It’s not about you','Skip the long shots','Psychology comes first','Keep the losers','Run full weeks','Count the boxes','Then do the math',
- 'You already sell online','You want a shortcut','Don’t stop at the first row','Hi, I’m Neil','Test the fix','Start with these three','Both are dangerous oversimplifications','I’ll audit your store','It’s for you if','Skip it if'}
+ 'You already sell online','You want a shortcut','Don’t stop at the first row','Hi, I’m Neil','Test the fix','Start with these three','Both are dangerous oversimplifications','I’ll audit your store','It’s for you if','Skip it if','They’re for you if','Skip them if'}
 def title(t):
     w=t.split(' ');last=len(w)-1
     def one(i,x):
@@ -20,7 +20,7 @@ def caps(h):
     h=re.sub(r'(<(?:a|button)[^>]*class="?(?:btn|cta|lock)[^>]*>)([^<]+)',always,h)          # buttons
     h=re.sub(r'(<b>)([^<?.:]+)(?=</b><(?:span|small)>|</b>[A-Z][^<]+</span></a>)',always,h)  # offer strip, topics, form choices
     h=re.sub(r'(<h[123][^>]*>)([^<]+)(?=</h[123]>)',lambda m:m[0] if sentence(m[2]) or (len(m[2].split())>4 and m[2] not in ALSO) else always(m),h)
-    h=h.replace('>Store audit</span>','>Store Audit</span>').replace('Unlock with your email','Unlock with Your Email').replace('In the paid course','In the Paid Course')
+    h=h.replace('>Store audit</span>','>Store Audit</span>').replace('Unlock with your email','Unlock with Your Email').replace('In my classes</a>','In My Classes</a>')
     h=re.sub(r'<div class="order"><ol>.*?</ol>|<div class="paths">.*?</ol></div></div>',lambda b:re.sub(r'(<li>)([^<]+)',always,b[0]),h,flags=re.S)  # paths only, never normal lists
     h=re.sub(r'(data-l=")([^"]+)',always,h).replace('<legend>Free store quiz','<legend>Free Store Quiz')
     h=re.sub(r'(<th[^>]*>)([^<]+)',always,h)

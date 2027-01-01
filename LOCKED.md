@@ -16,7 +16,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Line under Store Audit in the offer strip: "Expert store review with recommendations".
 - Line under Ecommerce Training in the offer strip: "Learn the proven framework for success".
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
-- Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.
+- Homepage training section: headline "Ecommerce Classes", then the framework line under it.
 - Training section and coursework, in this order (Neil, Jan 1, 2027): 1 The Foundation (acquisition and website, "The yin and yang of ecommerce success"), 2 Acquisition Channels ("Which ones work, and for what?"), 3 User Experience, which is the website ("How does your product enhance your shopper's life?"), 4 Know Your Data ("Which KPIs matter and reveal opportunities?"), 5 Customer Behavior (heat maps, page depth, dollars per click, rage clicks, friction points). He has not decided what comes after that.
 - Customer intent is about their activity (what they're doing) and their intent (what they came to do). It is not their mood. Never call it mood.
 - Attribution page, "What about the first click?": "A $100 order probably gives all the attribution credit to the channel of the last click. But are you ignoring the importance of someone discovering your product on social?"
@@ -34,7 +34,6 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
 - Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.
 - Where to Start page (lesson.html) opens with "Ecommerce hacking is a way of thinking" and "Ask yourself the questions below. They'll give you a good idea of how well you know your own data. Don't know the answers? No problem!"
-- Where to Start page (lesson.html) ends with "Need help figuring these out?" and a Store Audit button, right after the questions.
 - Where to Start page (lesson.html): no made-up store table and no "This lesson is free." Neil took both out, and the "High on both. Protect it." tip.
 - Where to Start page (lesson.html): the three questions (most visited, most valuable, highest converting), "Ask yourself how to get more traffic to them." under most valuable (never "where the dollars are": valuable means per visitor, not total sales), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
@@ -47,10 +46,13 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - The strip of three offers under the homepage photo.
 
 ## Choices
-- The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), and a free page of questions.
+- The offers: online self-paced classes first, then the store audit (paid, by quote), one-on-one sessions, and free questions and guides.
+- Call them "classes" and the button "Take My Classes". Never "training" (Neil: "people don't really buy training", nobody knows what it means). Always say they are online and self-paced.
+- The class ladder: Intro to Ecommerce (overview of all five parts), then focused ones for people who want more: Acquisition, User Experience. More may follow.
+- Every guide ends with a sign-up for the matching class, with Store Audit second. Each sign-up records the page and class, which shows which class to build first.
 - It is called "Here's Where to Start" on the homepage (Neil's words) and "Start with These Questions" in the menu, footer, Guides page and buttons, not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
 - The contact form (name, email, message) is on the About page. Menu and footer call it "About & Contact".
-- Menu: Start with These Questions (Neil's words), Guides, Training, About & Contact, Store Audit. Keep it this short. New pages go on the Guides page and in the footer (`GROUPS` in build.py), never in the menu.
+- Menu: Start with These Questions (Neil's words), Guides, Take My Classes, About & Contact, Store Audit. Keep it this short. New pages go on the Guides page and in the footer (`GROUPS` in build.py), never in the menu.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
 - Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then the winding path illustration, showing Neil's most common path: Social Ad, Search Ad, Organic Entry, bag (no note under it about the gold or the last click), the same one as on the attribution page. Neil prefers it to the arrow table and to the old first touch / last touch chart.
 - Hidden from every list: Shipping and Returns Audit. The Growth Goal Calculator is deleted.

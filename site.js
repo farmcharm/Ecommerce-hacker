@@ -36,13 +36,13 @@ if(quiz){
   send=async()=>{if(!window.EH_FORM)return false;try{return(await fetch(window.EH_FORM,{method:'POST',body:new URLSearchParams(new FormData(quiz))})).ok}catch{return false}},
   show=n=>{at=n;S.forEach((s,i)=>s.hidden=i!=n);err.textContent='';back.hidden=!n;next.textContent=n?n==S.length-1?'Show My Result':'Next':'Start';quiz.querySelector('.prog i').style.width=n/(S.length-1)*100+'%';quiz.querySelector('.count').textContent=n?`Question ${n} of ${S.length-1}`:'Takes about a minute'},
   // First match wins: heading, message, main button, second button
-  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Learn what each channel does first','My course is for stores that already sell, so don’t buy it yet. Start with the guide to every channel, so you know your options before you spend on ads.',['Digital Channel Overview','ecommerce-marketing-channels'],['Try the UX Audit','audit-ux']]
+  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Learn what each channel does first','My classes are for stores that already sell, so wait on those. Start with the guide to every channel, so you know your options before you spend on ads.',['Digital Channel Overview','ecommerce-marketing-channels'],['Try the UX Audit','audit-ux']]
     :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with what people come to each channel to do.',['Customer Intent','customer-intent'],['Digital Channel Overview','ecommerce-marketing-channels']]
     :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX Audit','audit-ux'],['See the Visitors Audit','audit-visitors']]
     :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the Visitors Audit','audit-visitors'],['Run the UX Audit','audit-ux']]
-    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. But what did they come there to do?',['Customer Intent','customer-intent'],['Ecommerce Training','course']]
+    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. But what did they come there to do?',['Customer Intent','customer-intent'],['Take My Classes','course']]
     :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Which of your pages are worth the most per visitor?',['Start with These Questions','lesson'],['Store Audit','store-audit']]
-    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX Audit','audit-ux'],['Ecommerce Training','course']];
+    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX Audit','audit-ux'],['Take My Classes','course']];
   // "None" and real choices can't both be ticked
   quiz.addEventListener('change',e=>{const t=e.target;if(t.type!='checkbox'||!t.checked)return;const no=v=>v=='none'||v=='nowhere';Q(`[name="${t.name}"]`,quiz).forEach(x=>{if(x!=t&&(no(t.value)||no(x.value)))x.checked=false})});
   back.addEventListener('click',()=>show(at-1));
@@ -53,12 +53,18 @@ if(quiz){
     if(!at&&sent!=email.value){sent=email.value;send()}
     if(at<S.length-1){show(at+1);S[at].querySelector('input,textarea').focus({preventScroll:true});return}
     const f=new FormData(quiz),[h,p,a,b]=pick(Object.fromEntries(f),f.getAll('channels'),f.getAll('sell')),big=['80k-800k','over-800k'].includes(f.get('sales')),r=document.getElementById('result'),m=r.querySelector('.msg');
-    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Store Audit','store-audit']:b[1]=='store-audit'?['Ecommerce Training','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
+    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Store Audit','store-audit']:b[1]=='store-audit'?['Take My Classes','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
     if(!window.EH_FORM)m.textContent='This is a preview. The form isn’t connected yet, so nothing was sent.';
     else if(!await send())m.textContent='Your answers didn’t reach me, but your result above still works.';
   });show(0);
 }
 for(const a of Q('a[href="#join"]'))a.addEventListener('click',e=>{e.preventDefault();document.getElementById('join').scrollIntoView();document.getElementById('email').focus({preventScroll:true})});
 }
+// "I want this one" ticks that class on the sign-up form.
+document.addEventListener('click',e=>{const a=e.target.closest('[data-class]');if(!a)return;e.preventDefault();const f=document.getElementById('classlist');f.querySelectorAll('input[name=class]').forEach(x=>{if(x.value==a.dataset.class)x.checked=true});f.scrollIntoView()});
+// An audit picked on any page is ticked on the quote form. In the preview all pages are one document.
+{const tick=v=>{const b=[...document.querySelectorAll('input[name=audit]')];if(b.length){b.forEach(x=>x.checked=x.value==v);b[0].dispatchEvent(new Event('change',{bubbles:true}))}return b.length},form=()=>document.getElementById('apply');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(!a)return;if(tick(a.dataset.pick)){if(form().offsetParent){e.preventDefault();form().scrollIntoView()}}else try{sessionStorage.setItem('eh-pick',a.dataset.pick)}catch{}});
+if(form()&&!window.EH_PREVIEW)try{const v=sessionStorage.getItem('eh-pick');if(v){tick(v);sessionStorage.removeItem('eh-pick')}}catch{}}
 // "Pick at least one" for groups of checkboxes
 for(const g of document.querySelectorAll('[data-need]')){const b=[...g.querySelectorAll('input')],f=()=>b[0].setCustomValidity(b.some(x=>x.checked)?'':g.dataset.need);b.forEach(x=>x.addEventListener('change',f));g.closest('form').addEventListener('reset',()=>setTimeout(f));f()}

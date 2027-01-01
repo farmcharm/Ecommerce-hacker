@@ -4,6 +4,10 @@ Neil wrote, chose or approved everything below. Build around it. If something he
 
 The test for anything not listed: if Neil gave the wording or made the choice, it is locked. If unsure, treat it as locked.
 
+## How the site teaches
+Neil, Jan 1, 2027: "I'm not that interested in getting into prescriptions of what to do. It's more thought provoking questions to make them learn more and it'll lead them to ideas."
+So ask questions that make an owner look at their own store. Don't hand out steps and instructions in new content. Explaining what a term means is fine.
+
 ## Words
 - Homepage headline: "I'm not here to agree with you. But I can teach you what works in ecommerce."
 - Homepage text under it, kept short on purpose: "Identify what works. Filter out the noise."

@@ -12,7 +12,7 @@ Work from the top. One real improvement a day beats ten small edits. Add what yo
 7. Forms: clear error and success messages, and what to do if sending fails.
 8. Sharing previews for TikTok, text and email: picture, title and description for each page.
 9. Privacy page: matches what the forms collect.
-10. Written guides, each built on something Neil has said: when to ask people to make an account, how more traffic and conversion rate pull against each other, and what to ask before you cut a channel.
+10. Written guides, built as thought-provoking questions and not as instructions, each on something Neil has said: when to ask people to make an account, how more traffic and conversion rate pull against each other, and what to ask before you cut a channel.
 
 ## Waiting on Neil
 - Price for audits and one-on-one hours

@@ -22,6 +22,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Attribution page, "What about the first click?": "A $100 order probably gives all the attribution credit to the channel of the last click. But are you ignoring the importance of someone discovering your product on social?"
 - Attribution page, "Do you know your attribution settings?": "A rep from a major social platform once told me they drove more sales to my site in a month than my whole store made in total. Understanding the attribution settings of all your acquisition and ad channels is paramount." Neil's true story. Never name the platform.
 - A/B Testing link on the homepage: "Find out if your test really won, and which ideas not to test at all. Tests take time, and that can mean huge opportunity loss."
+- Homepage button: "About Me", not "About Neil".
 - Customer Intent headline: "What were they doing before they saw your ad?"
 - Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.

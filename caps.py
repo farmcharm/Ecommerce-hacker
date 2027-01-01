@@ -6,7 +6,7 @@ ALSO={'How to build an ecommerce business review','Two ways to learn it','The wh
 SMALL=set('a an the and or of to for in on at by with as vs but from per'.split())
 # Short headings that are really sentences, or sit in a list of sentences.
 KEEP={'Growth is three numbers','It’s not about you','Skip the long shots','Keep the losers','Run full weeks','Count the boxes','Then do the math',
- 'You already sell online','You want a shortcut','Don’t stop at the first row','Hi, I’m Neil','Test the fix','Both are dangerous oversimplifications','I’ll audit your store','It’s for you if','Skip it if'}
+ 'You already sell online','You want a shortcut','Don’t stop at the first row','Hi, I’m Neil','Test the fix','Start with these three','Both are dangerous oversimplifications','I’ll audit your store','It’s for you if','Skip it if'}
 def title(t):
     w=t.split(' ');last=len(w)-1
     def one(i,x):

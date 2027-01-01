@@ -23,6 +23,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Attribution page, "Do you know your attribution settings?": "A rep from a major social platform once told me they drove more sales to my site in a month than my whole store made in total. Understanding the attribution settings of all your acquisition and ad channels is paramount." Neil's true story. Never name the platform.
 - A/B Testing link on the homepage: "Find out if your test really won, and which ideas not to test at all. Tests take time, and that can mean huge opportunity loss."
 - Homepage button: "About Me", not "About Neil".
+- "So where do I find this number?": "Google Analytics used to show it for you, as Page Value. The current version doesn't, so you have to build it yourself. I still do, because it's a valuable metric. How to build it is part of the ecommerce training."
 - Customer Intent headline: "What were they doing before they saw your ad?"
 - Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.
@@ -48,7 +49,8 @@ So ask questions that make an owner look at their own store. Don't hand out step
 ## Choices
 - The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), and a free page of questions.
 - It is called "Here's Where to Start" on the homepage (Neil's words) and "Where to Start" in the menu, footer and buttons, not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
-- Menu: Where to Start, Training, About, Store audit.
+- Contact page with a short form (name, email, message), linked in the footer and on About.
+- Menu: Where to Start, Guides, Training, About, Store Audit. Keep it this short. New pages go on the Guides page and in the footer (`GROUPS` in build.py), never in the menu.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
 - Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then the winding path illustration, showing Neil's most common path: Social Ad, Search Ad, Organic Entry, bag (no note under it about the gold or the last click), the same one as on the attribution page. Neil prefers it to the arrow table and to the old first touch / last touch chart.
 - Hidden from every list: Shipping and Returns Audit. The Growth Goal Calculator is deleted.

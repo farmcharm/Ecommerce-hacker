@@ -6,7 +6,7 @@ To change text, edit `build.py` and run `python3 build.py`, which rewrites `site
 
 ## Forms
 
-The forms use Netlify Forms. Turn on form detection in Netlify before the first deploy. Submissions show up in Netlify under Forms: `start`, `audits`, `work-with-me`, `halo` and `answers`.
+The forms use Netlify Forms. Turn on form detection in Netlify before the first deploy. Submissions show up in Netlify under Forms: `start`, `audits`, `work-with-me`, `contact`, `halo` and `answers`.
 
 ## Domain and search
 

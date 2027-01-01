@@ -2,7 +2,7 @@
 Runs on every page at build time, so new buttons and labels follow the rule by themselves."""
 import re
 # Longer labels that still need capitals, to match the ones beside them.
-ALSO={'Two ways to learn it','The why behind each one','Free search and AI answers','Three ways to measure it','What to do with it','The slide that holds the room','How to rank what’s next','What no model can see','What goes wrong in most reviews','How to explain it to your boss','What to say when you missed the goal','Five signs you have one','Four words to know first'}
+ALSO={'How to build an ecommerce business review','Two ways to learn it','The why behind each one','Free search and AI answers','Three ways to measure it','What to do with it','The slide that holds the room','How to rank what’s next','What no model can see','What goes wrong in most reviews','How to explain it to your boss','What to say when you missed the goal','Five signs you have one','Four words to know first'}
 SMALL=set('a an the and or of to for in on at by with as vs but from per'.split())
 # Short headings that are really sentences, or sit in a list of sentences.
 KEEP={'Growth is three numbers','It’s not about you','Skip the long shots','Keep the losers','Run full weeks','Count the boxes','Then do the math',
@@ -21,6 +21,7 @@ def caps(h):
     h=re.sub(r'(<b>)([^<?.:]+)(?=</b><(?:span|small)>|</b>[A-Z][^<]+</span></a>)',always,h)  # offer strip, topics, form choices
     h=re.sub(r'(<h[123][^>]*>)([^<]+)(?=</h[123]>)',lambda m:m[0] if sentence(m[2]) or (len(m[2].split())>4 and m[2] not in ALSO) else always(m),h)
     h=h.replace('>Store audit</span>','>Store Audit</span>').replace('Unlock with your email','Unlock with Your Email').replace('In the paid course','In the Paid Course')
+    h=re.sub(r'((?:<div class="order"><ol>|</li>)<li>)([^<]+)',always,h)                      # homepage paths
     h=re.sub(r'(<th[^>]*>)([^<]+)',always,h)
     h=re.sub(r'(<label(?: class="?field"?)?(?: for="[^"]*")?>)([^<]+)',lambda m:m[0] if sentence(m[2].strip()) or m[2].startswith('Leave') else always(m),h)
     h=re.sub(r'(<label class="opt"><input[^>]*><span>)([^<]+)(?=</span>)',lambda m:m[0] if re.match(r'I[ ’]|It’s|Yes|No,',m[2]) else always(m),h)

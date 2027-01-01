@@ -8,6 +8,7 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 - Homepage headline: "I'm not here to agree with you. But I can teach you what works in ecommerce."
 - Homepage text under it: "Identify what works. Filter out the noise. That's where I come in. I've delivered triple-digit growth for major brands by building their online stores one channel at a time."
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
+- Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
@@ -26,6 +27,9 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 - The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), free lesson.
 - Menu: Free lesson, Training, About, Store audit.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
+- Homepage attribution section: example orders as Google Analytics style paths with arrows. Not the old first touch / last touch chart.
+- Hidden from every list: Growth Goal Calculator, Shipping and Returns Audit.
+- Names: "How to Build an Ecommerce Business Review" (how to structure it, what to share, and how to prepare for questions) and "Digital Channel Overview".
 - Capital letters: buttons, menu items, names and short labels use Title Case ("Store Audit", "Request a Quote"). Full sentences and questions don't. `caps.py` does this at build time, so add a new exception there.
 - The quote form asks what kind of audit they want and makes them explain.
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.

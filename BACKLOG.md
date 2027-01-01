@@ -16,6 +16,8 @@ Work from the top. One real improvement a day beats ten small edits. Add what yo
 
 11. SEO and AI Search page: recheck the linked facts every month, because they change fast.
 
+12. Privacy Policy must match reality. Update it whenever analytics, an email service, ads or the class site is added.
+
 ## Waiting on Neil
 - Price for the intro class
 - The course format, and where Email and Text, The Tech Stack and Running It at Scale belong in his framework

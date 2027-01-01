@@ -66,13 +66,13 @@ if(quiz){
   send=async()=>{if(!window.EH_FORM)return false;try{return(await fetch(window.EH_FORM,{method:'POST',body:new URLSearchParams(new FormData(quiz))})).ok}catch{return false}},
   show=n=>{at=n;S.forEach((s,i)=>s.hidden=i!=n);err.textContent='';back.hidden=!n;next.textContent=n?n==S.length-1?'Show my result':'Next':'Start';quiz.querySelector('.prog i').style.width=n/(S.length-1)*100+'%';quiz.querySelector('.count').textContent=n?`Question ${n} of ${S.length-1}`:'Takes about a minute'},
   // First match wins: heading, message, main button, second button
-  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Start with the three numbers that grow a store','My course is for stores that already sell, so don’t buy it yet. Start with the free lesson. It shows you what drives sales before you spend on ads.',['Read the free lesson','lesson'],['Try the UX audit','audit-ux']]
-    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with the three numbers behind your sales. They work anywhere you sell.',['Read the free lesson','lesson'],['Set your growth goal','audit-growth-goal']]
+  pick=(d,ch,se)=>d.stage=='starting'||d.sales=='none'||se.includes('nowhere')?['Learn what each channel does first','My course is for stores that already sell, so don’t buy it yet. Start with the guide to every channel, so you know your options before you spend on ads.',['Channels explained','ecommerce-marketing-channels'],['Try the UX audit','audit-ux']]
+    :!se.includes('website')?['Know your numbers on every marketplace','A marketplace controls most of the page, so your own website audits can wait. Start with a growth goal. It works anywhere you sell.',['Set your growth goal','audit-growth-goal'],['Channels explained','ecommerce-marketing-channels']]
     :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX audit','audit-ux'],['See the visitors audit','audit-visitors']]
     :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the visitors audit','audit-visitors'],['Run the UX audit','audit-ux']]
-    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. Set your goal first, so you know how many visits you need from it.',['Set your growth goal','audit-growth-goal'],['See the course','course']]
-    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Set your growth goal, then pick the three moves that get you there.',['Set your growth goal','audit-growth-goal'],['Work with me','work-with-me']]
-    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX audit','audit-ux'],['See the course','course']];
+    :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. Set your goal first, so you know how many visits you need from it.',['Set your growth goal','audit-growth-goal'],['Ecommerce training','course']]
+    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Set your growth goal, then pick the three moves that get you there.',['Set your growth goal','audit-growth-goal'],['Store audit','store-audit']]
+    :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX audit','audit-ux'],['Ecommerce training','course']];
   // "None" and real choices can't both be ticked
   quiz.addEventListener('change',e=>{const t=e.target;if(t.type!='checkbox'||!t.checked)return;const no=v=>v=='none'||v=='nowhere';Q(`[name="${t.name}"]`,quiz).forEach(x=>{if(x!=t&&(no(t.value)||no(x.value)))x.checked=false})});
   back.addEventListener('click',()=>show(at-1));
@@ -83,10 +83,27 @@ if(quiz){
     if(!at&&sent!=email.value){sent=email.value;send()}
     if(at<S.length-1){show(at+1);S[at].querySelector('input,textarea').focus({preventScroll:true});return}
     const f=new FormData(quiz),[h,p,a,b]=pick(Object.fromEntries(f),f.getAll('channels'),f.getAll('sell')),big=['80k-800k','over-800k'].includes(f.get('sales')),r=document.getElementById('result'),m=r.querySelector('.msg');
-    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Work with me','work-with-me']:b[1]=='work-with-me'?['See the course','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
+    r.querySelector('h1').textContent=h;r.querySelector('.lead').textContent=p;link('r-a',...a);link('r-b',...(big?['Store audit','store-audit']:b[1]=='store-audit'?['Ecommerce training','course']:b));quiz.hidden=true;r.hidden=false;r.focus();
     if(!window.EH_FORM)m.textContent='This is a preview. The form isn’t connected yet, so nothing was sent.';
     else if(!await send())m.textContent='Your answers didn’t reach me, but your result above still works.';
   });show(0);
 }
 for(const a of Q('a[href="#join"]'))a.addEventListener('click',e=>{e.preventDefault();document.getElementById('join').scrollIntoView();document.getElementById('email').focus({preventScroll:true})});
 }
+// Is the A/B test result real? Two-proportion z-test, two-sided, 5% cutoff.
+{const el=i=>document.getElementById(i);if(el('ab-va')){
+  const v=i=>Math.max(0,parseFloat(el(i).value)||0),put=(i,t)=>el(i).textContent=t,
+  erf=x=>{const t=1/(1+.3275911*x);return 1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x)};
+  const go=()=>{const va=v('ab-va'),vb=v('ab-vb'),oa=v('ab-oa'),ob=v('ab-ob'),blank=s=>{put('ab-l','–');put('ab-p','–');put('ab-n','–');put('ab-say',s)};
+    if(!va||!vb)return blank('Add visitors for both pages.');
+    if(oa>va||ob>vb)return blank('Orders can’t be higher than visitors. Check your numbers.');
+    if(!oa)return blank('The current page needs at least one order to compare against.');
+    const a=oa/va,b=ob/vb,q=(oa+ob)/(va+vb),se=Math.sqrt(q*(1-q)*(1/va+1/vb)),z=se?Math.abs(b-a)/se:0,p=1-erf(z/Math.SQRT2),lift=(b/a-1)*100;
+    put('ab-l',(lift>0?'+':'')+lift.toFixed(Math.abs(lift)<10?1:0)+'%');put('ab-p',p<.001?'under 0.1%':(p*100).toFixed(p<.1?1:0)+'%');
+    const n=a!==b?2.8016**2*(a*(1-a)+b*(1-b))/(b-a)**2:Infinity;put('ab-n',Number.isFinite(n)?(+Math.ceil(n).toPrecision(2)).toLocaleString('en-US'):'–');
+    put('ab-say',Math.min(oa,ob)<25?'Too early to tell. Each page needs more orders before you can trust any result.':p<.05?(lift>0?'This looks like a real win. If you picked the finish line before you started, go with the new page.':'This looks like a real loss. Keep the current page and write down what you learned.'):a===b?'No difference so far.':'Too early to tell. This gap could easily be luck, so don’t call it yet.')};
+  document.querySelectorAll('#abcalc input').forEach(e=>e.addEventListener('input',go));go();
+}}
+
+// "Pick at least one" for groups of checkboxes
+for(const g of document.querySelectorAll('[data-need]')){const b=[...g.querySelectorAll('input')],f=()=>b[0].setCustomValidity(b.some(x=>x.checked)?'':g.dataset.need);b.forEach(x=>x.addEventListener('change',f));g.closest('form').addEventListener('reset',()=>setTimeout(f));f()}

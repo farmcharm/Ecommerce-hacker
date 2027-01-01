@@ -1,0 +1,40 @@
+# Locked: do not rewrite, move, restyle or remove
+
+Neil wrote, chose or approved everything below. Build around it. If something here looks wrong or could be better, leave it alone and suggest the change in the run report. Only Neil can unlock an item, by saying so himself.
+
+The test for anything not listed: if Neil gave the wording or made the choice, it is locked. If unsure, treat it as locked.
+
+## Words
+- Homepage headline: "I'm not here to agree with you. But I can teach you what works in ecommerce."
+- Homepage text under it: "Identify what works. Filter out the noise. That's where I come in. I've delivered triple-digit growth for major brands by building their online stores one channel at a time."
+- "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
+- Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."
+- About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
+- Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
+- Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.
+- Free lesson: the three questions (most visited, most valuable, highest converting), revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
+- Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
+- Tagline he loves, for later use: "Don't hire me to agree with you."
+
+## Look
+- The lobby photo at the top of the homepage, the charcoal, ivory, sage and gold colors, and the serif headlines.
+- Concrete lobby at the top means home. Every other page opens with the green header.
+- Logo: EcommerceHacker, big E, small c, "Hacker" in gold.
+- The strip of three offers under the homepage photo.
+
+## Choices
+- The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), free lesson.
+- Menu: Free lesson, Training, About, Store audit.
+- Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
+- The quote form asks what kind of audit they want and makes them explain.
+- "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
+
+## Never
+- Name Neil's employers, past employers, clients or vendors, or publish their numbers.
+- Invent testimonials, clients, results, prices, dates or course features.
+- Promise that someone's sales will grow.
+- Offer workshops, on-site visits or consulting days.
+- Cover falling sales or shipping.
+- Say what the course includes (videos, quizzes, certificates) until Neil decides.
+- Use blue, pink, cartoon drawings or stock-looking people.
+- Push to `main`. That publishes the site and costs money. Only Neil says "publish".

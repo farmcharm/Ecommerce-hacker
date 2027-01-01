@@ -1,2 +1,11 @@
 [build]
   publish = "site"
+
+[[redirects]]
+  from = "/work-with-me.html"
+  to = "/store-audit.html"
+  status = 301
+[[redirects]]
+  from = "/work-with-me"
+  to = "/store-audit.html"
+  status = 301

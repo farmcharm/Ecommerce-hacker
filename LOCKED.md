@@ -29,7 +29,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Customer Intent headline: "What were they doing before they saw your ad?"
 - Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.
-- The training page topics follow the same order.
+- The class page sells Intro to Ecommerce first and shows every module and lesson (`INTRO` in build.py). Neil: "The intro is what I want them to take and cover the most... they will want to see all the modules in that class or they are not going to buy it off of 2 sentences." Never shorten it. After his five come Email and Text, The Tech Stack, Running It at Scale.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."
 - About page: "I have a degree in psychology, and I'm always thinking of the customer's psychology first." Never on the homepage: Neil says a bachelor's degree is not that brag worthy.
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."

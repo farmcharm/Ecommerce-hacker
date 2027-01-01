@@ -218,3 +218,6 @@ li::marker{font-variant-numeric:normal}
 .sell .btn{margin-top:26px}.picks{margin-top:34px}.picks+.btn{margin-top:10px}@media(min-width:700px){.list.picks{grid-template-columns:1fr 1fr}}
 .help{margin-top:26px;font-size:17px}.small{font-size:15px}.sell .lead a,.help a{color:inherit;font-weight:600}.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;flex-basis:100%;margin-bottom:10px}.pickc{margin-top:14px}
 .price{font-family:var(--serif);font-size:clamp(28px,3vw,36px);margin-top:20px}.price+.lead{margin-top:6px}
+/* class curriculum */
+.unit{align-items:start}.unit>div p{margin-top:6px}.unit ul{margin:0;padding-left:20px;columns:2;column-gap:44px;color:var(--ch);font-size:17px;line-height:1.45}.unit li{break-inside:avoid;padding:4px 0}
+@media(min-width:821px){.mod.unit{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}}@media(max-width:560px){.unit ul{columns:1;margin-top:8px}}

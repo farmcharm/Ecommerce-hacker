@@ -111,7 +111,9 @@ CM={'#425cfb':'#5d8172','#ffd84a':'#d6b56c','#e0b41f':'#b08d3e','#111318':'#1919
 def tone(x):
     for a,b in CM.items(): x=re.sub(re.escape(a),b,x,flags=re.I)
     return x
-for k in P: P[k]=(P[k][0],P[k][1],tone(P[k][2]))
+from caps import caps,links
+for k in P: P[k]=(P[k][0],P[k][1],caps(tone(P[k][2])))
+menu=nav;nav=lambda cur:links(menu(cur));foot=links(foot);join=caps(join)
 css=open('site.css').read();js=open('site.js').read()
 shutil.rmtree('site',ignore_errors=True);os.makedirs('site')
 for f in['site.css','site.js']+['img/'+x for x in os.listdir('img')]:shutil.copy(f,'site')

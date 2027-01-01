@@ -26,6 +26,7 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 - The offers: store audit (paid, by quote), ecommerce training (self-paced course or one-on-one hours), free lesson.
 - Menu: Free lesson, Training, About, Store audit.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
+- Capital letters: buttons, menu items, names and short labels use Title Case ("Store Audit", "Request a Quote"). Full sentences and questions don't. `caps.py` does this at build time, so add a new exception there.
 - The quote form asks what kind of audit they want and makes them explain.
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 

@@ -23,7 +23,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.
 - The training page topics follow the same order.
 - Training: "The framework and strategies I used to grow major brands' online stores." and "Understand the structure, the how and the why, and apply it to your own business."
-- About page: "I have a degree in psychology, and I'm always thinking of the customer's psychology first." True, and public.
+- About page: "I have a degree in psychology, and I'm always thinking of the customer's psychology first." Never on the homepage: Neil says a bachelor's degree is not that brag worthy.
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
 - Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.

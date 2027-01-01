@@ -25,6 +25,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Homepage button: "About Me", not "About Neil".
 - "So where do I find this number?": "Google Analytics used to show it for you, as Page Value. The current version doesn't, so you have to build it yourself. I still do, because it's a valuable metric. How to build it is part of the ecommerce training."
 - SEO and AI Search page: covers why it matters and what to ask, and says plainly that specialists go deeper.
+- Footer of every page (Neil asked for it, never remove): "The content on this website reflects my personal views and experience. It does not represent the views or positions of any employer or organization."
 - Customer Intent headline: "What were they doing before they saw your ad?"
 - Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.

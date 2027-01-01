@@ -188,7 +188,7 @@ nav a[aria-current]{box-shadow:inset 0 -2px var(--gold)}nav a.cta,nav a.cta[aria
 .order{border-top:1px solid var(--l);padding:20px 0}.order>b{font-size:19px;font-variant-numeric:normal}
 .order ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0}.order li{display:flex;align-items:center;font-size:16px;font-weight:600;background:#dbe5df;color:var(--ch);border-radius:5px;padding:8px 14px;margin-right:38px;position:relative}
 .order li:not(:last-child):after{content:"";position:absolute;left:calc(100% + 9px);top:50%;width:20px;height:12px;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12' fill='none' stroke='%23191918' stroke-width='2'%3E%3Cpath d='M0 6h18M13 1l5 5-5 5'/%3E%3C/svg%3E") no-repeat}
-.order li:last-child{background:var(--gold);margin-right:0}.note{margin-top:14px;font-size:15px;color:var(--g)}
+.order li:last-child{background:var(--gold);margin-right:0}.note{margin-top:14px;font-size:15px;color:var(--g)}.attribute .note{text-align:center}
 @media(max-width:480px){.order{align-items:flex-start;gap:12px}.order li{font-size:15px;padding:6px 11px;margin-right:34px}.order li:not(:last-child):after{left:calc(100% + 7px)}.order>b{padding-top:4px;font-size:17px}}
 .order ol{flex:1;min-width:0}.order>b{flex:none}
 /* finish pass, Jan 1 2027 */

@@ -41,7 +41,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - It is called "Here's Where to Start" on the homepage (Neil's words) and "Where to Start" in the menu, footer and buttons, not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
 - Menu: Where to Start, Training, About, Store audit.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
-- Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then example orders as Google Analytics style paths with arrows. Not the old first touch / last touch chart.
+- Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then the winding path illustration (TikTok, Google, Email, Search ad, bag), the same one as on the attribution page. Neil prefers it to the arrow table and to the old first touch / last touch chart.
 - Hidden from every list: Growth Goal Calculator, Shipping and Returns Audit.
 - Names: "How to Build an Ecommerce Business Review" (how to structure it, what to share, and how to prepare for questions) and "Digital Channel Overview".
 - Capital letters: buttons, menu items, names and short labels use Title Case ("Store Audit", "Request a Quote"). Full sentences and questions don't. `caps.py` does this at build time, so add a new exception there.

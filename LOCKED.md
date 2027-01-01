@@ -19,6 +19,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - About page opening: "In 2007, two things happened in my life. The first iPhone was released, and I began my work optimizing ecommerce websites."
 - Testing page: "Some ideas are bad. Stop testing them.", "Start where the most eyeballs are", the three steps, the good and bad ideas, and the "But how do I do that?" hook.
 - Ask your customers: collect complaints, fix, then test the fix; survey 25% or 50% of visitors.
+- Free lesson ends with "Need help figuring these out?" and a Store Audit button, right after the questions.
 - Free lesson: no made-up store table and no "This lesson is free." Neil took both out, and the "High on both. Protect it." tip.
 - Free lesson: the three questions (most visited, most valuable, highest converting), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."

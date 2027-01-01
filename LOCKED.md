@@ -47,13 +47,14 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - The strip of three offers under the homepage photo.
 
 ## Choices
-- The offers: online self-paced classes first, then the store audit (paid, by quote), one-on-one sessions, and free questions and guides.
+- The offers: online self-paced classes first. The store audit (paid, by quote) is second. Neil wants high scalability, low touch, hands-off income.
 - Call them "classes" and the button "Take My Classes". Never "training" (Neil: "people don't really buy training", nobody knows what it means). Always say they are online and self-paced.
 - The class ladder: Intro to Ecommerce (overview of all five parts), then focused ones for people who want more: Acquisition, User Experience. More may follow.
 - Every guide ends with a sign-up for the matching class, with Store Audit second. Each sign-up records the page and class, which shows which class to build first.
 - It is called "Here's Where to Start" on the homepage (Neil's words) and "Start with These Questions" in the menu, footer, Guides page and buttons, not "Free Lesson". It asks questions and teaches no lesson, so the old name misled people. "Free Lesson" can come back only when there is a real lesson.
 - The contact form (name, email, message) is on the About page. Menu and footer call it "About & Contact".
-- Menu: Start with These Questions (Neil's words), Guides, Take My Classes, About & Contact, Store Audit. Keep it this short. New pages go on the Guides page and in the footer (`GROUPS` in build.py), never in the menu.
+- Menu: Start with These Questions, Guides, Store Audit, About & Contact, and Take My Classes as the gold button. Keep it this short. New pages go on the Guides page and in the footer (`GROUPS` in build.py), never in the menu.
+- Take My Classes is the gold (main) button at the top of the homepage. Store Audit is second.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
 - Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then the winding path illustration, showing Neil's most common path: Social Ad, Search Ad, Organic Entry, bag (no note under it about the gold or the last click), the same one as on the attribution page. Neil prefers it to the arrow table and to the old first touch / last touch chart.
 - Hidden from every list: Shipping and Returns Audit. The Growth Goal Calculator is deleted.
@@ -63,6 +64,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 
 ## Never
+- Offer one-on-one sessions, coaching, calls or hourly time. Neil wants income that scales without his time.
 - Call Neil an SEO expert or sell an SEO audit. His words: "I'm not an SEO expert, those experts have very deep knowledge. But I can cover it with tips and highlighting the importance of it."
 - Calculators of any kind, anywhere. Neil has said this more than once. No number boxes, no pickers that work out results.
 - Hero buttons that only jump further down the same page (except Request a Quote).

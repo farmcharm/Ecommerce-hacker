@@ -12,7 +12,7 @@ CLASSES=[('Intro to Ecommerce','Start here. The big picture of how bringing peop
 HELP=lambda pick:f'<p class="help">Need help figuring these out? <a href="store-audit.html" data-pick="{pick}">Store Audit</a></p>'
 def signup(k,body,ok='You’re on the list. You’ll hear first.'): return f'<form class="mail" name="classes" method="post" data-netlify="true" netlify-honeypot="company-fax" data-ok="{ok}"><input type="hidden" name="form-name" value="classes"><input type="hidden" name="page" value="{k}"><p hidden><label>Leave this empty<input name="company-fax" tabindex="-1" autocomplete="off"></label></p>{body}<label for="ce-{k}">Your email</label><input id="ce-{k}" name="email" type="email" autocomplete="email" placeholder="you@yourstore.com" required><button class="btn">Tell me when it opens</button></form><p class="msg" role="status"></p><p class="small">You’ll also get ecommerce growth tips. Unsubscribe whenever you want.</p>'
 def offer(k,h,p,cl,pick): return f'<section class="band blue sell"><div class="in"><h2>{h}</h2><p class="lead">{p} It’s in my <a href="course.html">{cl} class</a>. It’s online and self-paced, and it isn’t open yet.</p>'+signup(k,f'<input type="hidden" name="class" value="{cl}">')+HELP(pick)+'</div></section>'
-A,W,C,T,ALL='Analytics and attribution','Website and checkout','Ads and channel mix','One-on-one sessions','Whole store'
+A,W,C,ALL='Analytics and attribution','Website and checkout','Ads and channel mix','Whole store'
 I,Q,U='Intro to Ecommerce','Acquisition','User Experience'
 OFFERS={
 'lesson':('Want to find this number yourself?','Learn how to build revenue per visitor for your own pages.',I,A),
@@ -26,6 +26,6 @@ OFFERS={
 'audit-checkout':('Want to see your store the way I do?','Learn the thinking behind these checks.',U,W),
 'audit-visitors':('Want to know who’s really coming?','Learn what your own data says about your visitors.',I,A),
 'ecommerce-questions':('Want the thinking behind the answers?','Learn how the pieces fit together.',I,ALL),
-'d2c-business-review':('Want to walk in ready?','Learn which KPIs matter and how to talk about them.',I,T),
+'d2c-business-review':('Want to walk in ready?','Learn which KPIs matter and how to talk about them.',I,ALL),
 }
 NEXT='<section class="band"><div class="in"><h2>What happens next</h2><div class="list"><div><h3>1. You ask</h3><p>Tell me about your store and what you want to find out.</p></div><div><h3>2. I reply</h3><p>You hear from me by email, with questions or a quote.</p></div><div><h3>3. I review</h3><p>I go through your store myself. You can share view-only access to your analytics if you want me to go deeper.</p></div><div><h3>4. You get the list</h3><p>What to work on first, in order, and the why behind each one.</p></div></div></div></section>'

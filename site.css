@@ -199,3 +199,7 @@ main .topic[aria-current]{border-top:1px solid var(--l);padding-top:22px}main .p
 @media(max-width:480px){.home .btn{display:inline-block;margin-right:8px}}
 li::marker{font-variant-numeric:normal}
 .asks{grid-template-columns:repeat(2,minmax(0,1fr))}.asks h3{font-family:var(--serif);font-weight:500;font-size:clamp(21px,2vw,25px);line-height:1.3}@media(max-width:700px){.asks{grid-template-columns:minmax(0,1fr)}}
+/* offer strip: fit longer lines, and no seam when one wraps */
+.offers{align-items:start}
+@media(min-width:821px){.offers{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 28px}}
+@media(min-width:821px) and (max-width:1240px){.offers{background:var(--ch)}}

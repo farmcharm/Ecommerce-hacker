@@ -38,6 +38,7 @@ The test for anything not listed: if Neil gave the wording or made the choice, i
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 
 ## Never
+- Say "protect" about a web page. Nobody in ecommerce talks that way.
 - Name Neil's employers, past employers, clients or vendors, or publish their numbers.
 - Invent testimonials, clients, results, prices, dates or course features.
 - Promise that someone's sales will grow.

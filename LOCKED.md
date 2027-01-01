@@ -47,13 +47,15 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Menu: Where to Start, Training, About, Store audit.
 - Buttons and links name the thing ("Store audit"), never "See this" or "Go here". Buttons that do something say what they do.
 - Homepage attribution section: headline "Have you thought about attribution?" and "Customers rarely convert on their first interaction with your brand. Are you looking at the most common click paths?" Then the winding path illustration, showing Neil's most common path: Social Ad, Search Ad, Organic Entry, bag, the same one as on the attribution page. Neil prefers it to the arrow table and to the old first touch / last touch chart.
-- Hidden from every list: Growth Goal Calculator, Shipping and Returns Audit.
+- Hidden from every list: Shipping and Returns Audit. The Growth Goal Calculator is deleted.
 - Names: "How to Build an Ecommerce Business Review" (how to structure it, what to share, and how to prepare for questions) and "Digital Channel Overview".
 - Capital letters: buttons, menu items, names and short labels use Title Case ("Store Audit", "Request a Quote"). Full sentences and questions don't. `caps.py` does this at build time, so add a new exception there.
 - The quote form asks what kind of audit they want and makes them explain.
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 
 ## Never
+- Calculators of any kind, anywhere. Neil has said this more than once. No number boxes, no pickers that work out results.
+- Hero buttons that only jump further down the same page (except Request a Quote).
 - Use TikTok as a step in an attribution or click path example. Neil: it doesn't get measured in analytics. Say "Social Ad". The TikTok halo page is the place for TikTok.
 - Say "protect" about a web page. Nobody in ecommerce talks that way.
 - Name Neil's employers, past employers, clients or vendors, or publish their numbers.

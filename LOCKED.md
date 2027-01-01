@@ -24,6 +24,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - A/B Testing link on the homepage: "Find out if your test really won, and which ideas not to test at all. Tests take time, and that can mean huge opportunity loss."
 - Homepage button: "About Me", not "About Neil".
 - "So where do I find this number?": "Google Analytics used to show it for you, as Page Value. The current version doesn't, so you have to build it yourself. I still do, because it's a valuable metric. How to build it is part of the ecommerce training."
+- SEO and AI Search page: covers why it matters and what to ask, and says plainly that specialists go deeper.
 - Customer Intent headline: "What were they doing before they saw your ad?"
 - Customer Intent page opens with "I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness."
 - Customer Intent page (Neil's idea and examples): people on Instagram are doom scrolling for entertainment, so buying is a significant shift in mentality, which is why social is usually upper funnel; someone searching for a product on Google is there to buy. It is the first lesson under Acquisition Channels.
@@ -62,6 +63,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - "ecommerce" is lowercase in sentences. The name is Ecommerce Hacker.
 
 ## Never
+- Call Neil an SEO expert or sell an SEO audit. His words: "I'm not an SEO expert, those experts have very deep knowledge. But I can cover it with tips and highlighting the importance of it."
 - Calculators of any kind, anywhere. Neil has said this more than once. No number boxes, no pickers that work out results.
 - Hero buttons that only jump further down the same page (except Request a Quote).
 - Use TikTok as a step in an attribution or click path example. Neil: it doesn't get measured in analytics. Say "Social Ad". The TikTok halo page is the place for TikTok.

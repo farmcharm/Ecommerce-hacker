@@ -17,6 +17,7 @@ I,Q,U='Intro to Ecommerce','Acquisition','User Experience'
 OFFERS={
 'lesson':('Want to find this number yourself?','Learn how to build revenue per visitor for your own pages.',I,A),
 'customer-intent':('Want to think like this in every channel?','Learn what people came to each channel to do, and what that means for your ads.',Q,C),
+'seo-ai-search':('Want to know where search fits?','Learn how free search works with your ads, social and email.',Q,ALL),
 'marketing-attribution-models':('Which number do you believe?','Learn how to read attribution without getting fooled by it.',Q,A),
 'ecommerce-marketing-channels':('Which channel should get your next dollar?','Learn which channels work, and for what.',Q,C),
 'tiktok-halo-effect':('How much is TikTok really selling for you?','Learn how social fits with everything else you run.',Q,C),

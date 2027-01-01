@@ -41,7 +41,7 @@ if(quiz){
     :d.analytics=='no'?['Start by seeing your visitors','Set up Google Analytics first. It’s free, and it shows you where to grow. While it collects data, run the UX audit, which doesn’t need any.',['Run the UX Audit','audit-ux'],['See the Visitors Audit','audit-visitors']]
     :d.analytics=='unsure'?['Find your real front door','You have the data, so let’s use it. This audit starts with one question: which page do most customers walk in on?',['Run the Visitors Audit','audit-visitors'],['Run the UX Audit','audit-ux']]
     :ch.filter(x=>x!='none').length<2?['Add a second source of visitors','A new channel can bring in people who’ve never heard of you. But what did they come there to do?',['Customer Intent','customer-intent'],['Ecommerce Training','course']]
-    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Which of your pages are worth the most per visitor?',['Where to Start','lesson'],['Store Audit','store-audit']]
+    :d.stage=='mature'?['Decide where the next dollar goes','You have the visitors and the data. Which of your pages are worth the most per visitor?',['Start with These Questions','lesson'],['Store Audit','store-audit']]
     :['Turn more of your visitors into buyers','You have several sources of visitors and you know your data. Your next gain is probably on the page itself.',['Run the UX Audit','audit-ux'],['Ecommerce Training','course']];
   // "None" and real choices can't both be ticked
   quiz.addEventListener('change',e=>{const t=e.target;if(t.type!='checkbox'||!t.checked)return;const no=v=>v=='none'||v=='nowhere';Q(`[name="${t.name}"]`,quiz).forEach(x=>{if(x!=t&&(no(t.value)||no(x.value)))x.checked=false})});

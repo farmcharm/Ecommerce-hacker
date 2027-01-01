@@ -12,6 +12,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Homepage headline: "I'm not here to agree with you. But I can teach you what works in ecommerce."
 - Homepage text under it, kept short on purpose: "Identify what works. Filter out the noise."
 - In the homepage "Hi, I'm Neil" section: "I've delivered triple-digit growth for major brands by building their online stores one channel at a time." Neil moved it out of the top.
+- Not under "Here's Where to Start" on the homepage: "Which pages make you money?" Neil called it bad.
 - Line under Ecommerce Training in the offer strip: "Learn the proven framework for success".
 - "Hi, I'm Neil": "I've been optimizing ecommerce websites since the year of the first iPhone."
 - Homepage training section: headline "Ecommerce Training and Course", so people know what they are reading about, then the framework line under it.

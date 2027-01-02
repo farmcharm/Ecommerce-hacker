@@ -28,7 +28,7 @@ CHANGE=[('Does it bother customers, or just you?','How do you know?'),
 ('How will you know it worked?','See <a href="ab-testing.html">A/B Testing</a> before you call it a win.')]
 def sec(h,p,a,c=''): return f'<section class="band{c}"><div class="in"><h2>{h}</h2><p class="lead">{p}</p>{asks(a)}</div></section>'
 CHECKOUT=('Checkout audit: questions to ask about your own checkout','What can you do to make your checkout easier, faster and simpler? Questions about your data, payment methods, customers and what each part of the page is for.',
-'<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already said yes. The real question is, what can I possibly do to make this checkout easier, faster and simpler to use and understand?</p></div></section>'
+'<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already made their purchase decision. Now, your job is to collect payment with as little friction as possible. Ask yourself, what can I possibly do to make this checkout easier, faster and simpler to use and understand?</p></div></section>'
 +sec('What does your data say?','There’s more than one way to look at a checkout. Your own numbers are a good place to begin.',DATA)
 +sec('How can people pay you?','They’re ready to pay. Can they do it the way they want to?',PAY,' black')
 +sec('What do you know about your customers?','Your numbers show where people leave. They don’t always show why.',VOICE)

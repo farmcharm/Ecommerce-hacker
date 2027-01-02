@@ -9,7 +9,7 @@ DATA=[('Which step do most people leave from?','Has it always been that step, or
 PAY=[('Do you offer Apple Pay and Google Pay?','How many of your customers are buying on a phone?'),
 ('Do you offer PayPal?','Do customers ask you for it?'),
 ('Do you offer Shop Pay?','How many of your customers already use it at other stores?'),
-('Do you offer installments, like Affirm or Klarna?','Is your average order big enough for people to want them? What do they cost you?'),
+('Do you offer installments, like Affirm or Klarna?','High-dollar items are an especially good fit for installment payments. Do you sell any?'),
 ('Which one do people use most?','Is that the one they see first?'),
 ('What happens when a card is declined?','Do they get a clear message and another way to pay?')]
 VOICE=[('What do people ask you right before they order?','Could the page have answered it?'),

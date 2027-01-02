@@ -1,10 +1,10 @@
 # Checkout guide: questions about the owner's own store, no score and no "do this" (Neil, Jan 1, 2027).
 # Several ways to look at a checkout. Shopping it like a stranger is only one of them (Neil, Jan 2, 2027).
 def asks(a): return '<div class="list asks">'+''.join(f'<div><h3>{q}</h3><p>{p}</p></div>' for q,p in a)+'</div>'
-DATA=[('Which step do most people leave from?','Has it always been that step, or did something change?'),
+DATA=[('Are your checkout steps tagged to monitor abandonment?','It usually takes a custom event for each section of checkout.'),
+('Are there any anomalies, or steps where a high portion of customers are leaving?','That may indicate potential issues or bugs in that step.'),
 ('Do people on phones finish as often as people on computers?','If not, what’s different about the two?'),
-('Do new customers finish as often as returning ones?','What do returning customers already know?'),
-('Does it depend on where they came from?','Was everyone who got this far ready to buy?')]
+('Do new customers finish as often as returning ones?','What do returning customers already know?')]
 # The payment methods to ask about are Neil's list (Jan 2, 2027).
 PAY=[('Do you offer Apple Pay and Google Pay?','How many of your customers are buying on a phone?'),
 ('Do you offer PayPal?','Do customers ask you for it?'),

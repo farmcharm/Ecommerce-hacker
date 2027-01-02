@@ -40,6 +40,7 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Where to Start page (lesson.html): the three questions (most visited, most valuable, highest converting), "Ask yourself how to get more traffic to them." under most valuable (never "where the dollars are": valuable means per visitor, not total sales), "Push traffic to your best converters." under the third one, revenue per visitor, and "Ignore your cart and checkout. Of course they're high. That's where people pay."
 - Checkout Audit page: no "Buy something from your own store on your phone." Neil took it out.
 - Store audit, anywhere: no "My time is limited, so I only take a few." Neil took it out: "it's unprofessional".
+- Checkout Audit page, at the top (Neil, Jan 2, 2027): "The real question is, what can I possibly do to make this checkout easier, faster and simpler to use and understand?" The whole page serves that question.
 - Checkout Audit page asks about payment methods, Neil's list (Jan 2, 2027): Apple Pay and Google Pay, PayPal, Shop Pay, and an installments provider like Affirm or Klarna. Under installments: "High-dollar items are an especially good fit for installment payments." Nothing after it: Neil took out "Do you sell any?"
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
 - Tagline he loves, for later use: "Don't hire me to agree with you."

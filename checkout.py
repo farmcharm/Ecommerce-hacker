@@ -12,7 +12,9 @@ PAY=[('Do you offer Apple Pay and Google Pay?','How many of your customers are b
 ('Do you offer installments, like Affirm or Klarna?','High-dollar items are an especially good fit for installment payments.'),
 ('Which one do people use most?','Is that the one they see first?'),
 ('What happens when a card is declined?','Do they get a clear message and another way to pay?')]
-VOICE=[('What do people ask you right before they order?','Could the page have answered it?'),
+VOICE=[('Do you sell to an older demographic?','If so, that may shape the way both your checkout and website are formatted, as they tend to be less tech-savvy.'),
+('Can your customers read and tap everything easily?','Have you watched one of them try?'),
+('What do people ask you right before they order?','Could the page have answered it?'),
 ('What do they complain about right after?','Was it something they missed at checkout?')]
 JOB=[('Who uses each answer you ask for?','Take the phone number. Who on your team needs it?'),
 ('What does an account do for the customer?','And what does it do for you?'),
@@ -29,7 +31,7 @@ CHECKOUT=('Checkout audit: questions to ask about your own checkout','What can y
 '<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already said yes. The real question is, what can I possibly do to make this checkout easier, faster and simpler to use and understand?</p></div></section>'
 +sec('What does your data say?','There’s more than one way to look at a checkout. Your own numbers are a good place to begin.',DATA)
 +sec('How can people pay you?','They’re ready to pay. Can they do it the way they want to?',PAY,' black')
-+sec('What are customers telling you?','Your numbers show where people leave. They don’t always show why.',VOICE)
++sec('What do you know about your customers?','Your numbers show where people leave. They don’t always show why.',VOICE)
 +sec('What is each part there to do?','Every part of your checkout was somebody’s decision. Is it still a good one?',JOB,' black')
 +sec('Try it like a stranger','This is one exercise, not the whole picture. Go through your own checkout as if you’d never seen it.',STRANGER)
 +sec('Does it need to change?','Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.',CHANGE,' black'))

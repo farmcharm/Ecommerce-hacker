@@ -3,7 +3,8 @@
 Work from the top. One real improvement a day beats ten small edits. Add what you find; move finished items to Done with the date.
 
 ## Next
-0. FIRST: rework the free guides, one per day. Neil, Jan 1, 2027: "The guides still need work", and he called the Checkout Audit "weird" because it pushed stores to change things that are fine. Start with Checkout Audit, then UX Audit, Visitors Audit, Business Review, A/B Testing, TikTok Halo Effect. For each: question every tip the way a skeptical ecommerce director would, cut anything that is only an opinion or depends on the store, and turn instructions into questions that make owners look at their own store. Keep his own words.
+0. FIRST: rework the free guides, one per day. Neil, Jan 1, 2027: "The guides still need work", and he called the Checkout Audit "weird" because it pushed stores to change things that are fine. Checkout Audit is done. Next: UX Audit, then Visitors Audit, Business Review, A/B Testing, TikTok Halo Effect. For each: question every tip the way a skeptical ecommerce director would, cut anything that is only an opinion or depends on the store, and turn instructions into questions that make owners look at their own store. Keep his own words.
+   - Broken on UX Audit and Visitors Audit: the "Send me the next audit" and "Send me the full audit" buttons do nothing, because the sign-up they jump to isn't on those pages. Take them out when each page is reworked, and don't promise an emailed audit that doesn't exist.
 1. Check every page as a first-time visitor on a phone: what is this, what can I get, what do I do next? Fix what is unclear around the locked parts.
 2. Store audit page: add "What happens after you ask" (you send the form, Neil replies with questions or a quote, he reviews, you get the ranked list). No times or prices until Neil gives them.
 3. The old "audit" tools: check titles and text so nobody thinks Neil reviews stores for free.
@@ -27,3 +28,4 @@ Work from the top. One real improvement a day beats ten small edits. Add what yo
 - The sign-up alert problem in Netlify (the `audits` form arrives on the site but no email alert)
 
 ## Done
+- 2027-01-02: Checkout Audit reworked into questions about the owner's own checkout, their data, and whether a change is needed at all. Gone: the tick boxes, score, Baymard numbers and the dead "Send me the full audit" button. Page text is in `checkout.py`.

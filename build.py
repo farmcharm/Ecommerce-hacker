@@ -7,6 +7,7 @@ from review import REVIEW
 from channels import CHANNELS
 from testing import TESTING
 from intent import INTENT
+from checkout import CHECKOUT
 from seo import SEO
 from sell import HOME,OFFERS,NEXT,CLASSES,HELP,offer,signup,picks
 from qa import QUESTIONS,ANSWERS,BOX
@@ -63,8 +64,7 @@ f'<section class="band hero home page"><div class="in two"><div><h1>The UX Audit
 def teaser(k,g,items,says,total,rest,extra=''):
     c=f'<h3 style="margin-top:22px">Want all {total} checks?</h3><p style="margin-top:6px">{rest}</p>'+JOIN('Send me the full audit')
     return audit(k,[(g,items)],says,c,extra)
-P['audit-checkout']=('The Checkout Audit for online stores','Free checkout audit. Count the boxes in your checkout and find the ones that don’t earn their place.',
-head('The Checkout Audit','They already said yes. Make the rest quick. Buy something from your own store on your phone.','')+teaser('co','Count the boxes',['“Apartment or suite” is behind a small link.','The coupon box is behind a small link.','Billing address is set to “same as shipping.”','Phone number is optional, or the page says why you need it.'],[[4,'A short, clean form. Nice work.'],[3,'Close. Each box you hide makes it faster to buy.'],[1,'Good place to grow. Start with the easiest box to hide.']],13,'The rest covers autofill, wallets, digital products and the last step.','<p>The average checkout has 11.3 boxes to fill in. Most stores need only 8.</p><p class="src">Source: <a href="https://baymard.com/blog/checkout-flow-average-form-fields">Baymard on checkout form fields</a></p>'))
+P['audit-checkout']=CHECKOUT
 P['audit-visitors']=('The Know Your Visitors Audit','Which page do most customers enter your website on? A free analytics audit for online stores.',
 head('The Know Your Visitors Audit','Quick question: which page do most customers enter your website on? You probably thought of your homepage. Now go and check.','')+teaser('kv','The front door',['I know the share of visits that start on my homepage.','I know the share that start on product, category and blog pages, added together.','My top five entry pages each make sense to someone who has never heard of us.'],[[3,'You know your front door. Most people are guessing.'],[1,'Open your analytics, choose the last 90 days and look at the Landing page report.']],15,'The rest covers phones, countries, returning visitors and your strongest states.','<h3>Don’t stop at the first row</h3><p style="margin-top:8px">Your homepage may still be the biggest single page. But if it gets 25% of entries and 200 product pages share 50%, twice as many people are walking in through a product page.</p>'))
 P['audit-shipping']=('The Shipping and Returns Audit','Free shipping and returns audit for online stores. Can you afford free shipping?',

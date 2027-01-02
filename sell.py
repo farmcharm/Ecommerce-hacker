@@ -23,7 +23,7 @@ OFFERS={
 'tiktok-halo-effect':('How much is TikTok really selling for you?','Learn how social fits with everything else you run.',Q,C),
 'ab-testing':('Want to know how I pick what to test?','Learn how to find your top pages, see what people click and score your ideas.',U,W),
 'audit-ux':('Want to see your store the way I do?','Learn the thinking behind these checks.',U,W),
-'audit-checkout':('Want to see your store the way I do?','Learn the thinking behind these checks.',U,W),
+'audit-checkout':('Want to see your store the way I do?','Learn the thinking behind these questions.',U,W),
 'audit-visitors':('Want to know who’s really coming?','Learn what your own data says about your visitors.',I,A),
 'ecommerce-questions':('Want the thinking behind the answers?','Learn how the pieces fit together.',I,ALL),
 'd2c-business-review':('Want to walk in ready?','Learn which KPIs matter and how to talk about them.',I,ALL),

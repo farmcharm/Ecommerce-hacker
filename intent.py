@@ -1,7 +1,7 @@
 # Customer intent page. The idea and most of the wording are Neil's (Jan 1, 2027).
 ROWS=[('Instagram and TikTok','Doom scrolling for entertainment',100),('YouTube','Watching something they picked',75),('Google: “best waterproof boots”','Comparing options',35),('Google: “waterproof boots size 10”','Ready to buy',10)]
 ASK=['What did they come there to do when your ad showed up?','Does your ad fit that moment, or interrupt it?','Are you judging Instagram by the same number as Google? Is that fair?','When they land on your site, does the page match what they came for?']
-INTENT=('Customer intent: what shoppers are thinking in each channel','People scroll Instagram for entertainment and search Google to find something. See how customer intent changes what each marketing channel can do for your store.',
+INTENT=('Customer intent: what shoppers are thinking in each channel','People scroll Instagram for entertainment and search Google to find something. See how customer intent changes what each channel can do for you.',
 '<section class="band hero page"><div class="in"><h1>What were they doing before they saw your ad?</h1><p>I rarely meet ecommerce professionals who think about customer intent. But doing so can make a massive difference in your effectiveness.</p></div></section>'
 +'<section class="band"><div class="in"><h2>How far are they from shopping?</h2><p class="lead">On Instagram, people are doom scrolling for entertainment. On Google, they typed in what they want. The longer the bar, the bigger the shift you’re asking for.</p><div class="shift">'
 +''.join(f'<div><h3>{a}</h3><p>{b}</p><i style="width:{w}%"></i></div>' for a,b,w in ROWS)

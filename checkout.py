@@ -26,12 +26,16 @@ CHANGE=[('Does it bother customers, or just you?','How do you know?'),
 ('How many people would notice?','Is this the biggest thing you could work on?'),
 ('What could it make worse?','Who likes it the way it is now?'),
 ('How will you know it worked?','See <a href="ab-testing.html">A/B Testing</a> before you call it a win.')]
+# Baymard's numbers, read Jan 2, 2027. Shipping appears only in these two lines, with no advice about it.
+WHY=[('Extra costs too high (shipping, tax, fees)',40),('Delivery was too slow',20),('Didn’t trust the site with their card',19),('Had to create an account',18),('Checkout too long or complicated',17)]
+LEAVE='<section class="band black"><div class="in"><h2>Why do people leave?</h2><p class="lead">These are the top reasons US shoppers gave. Which of these could be true for your store?</p><div class="liftbars">'+''.join(f'<div class="liftrow"><span>{n}</span><i><b style="width:{v/40*100:.1f}%"></b></i><strong>{v}%</strong></div>' for n,v in WHY)+'</div><p class="src">Leaves out people who were just browsing. Source: <a href="https://baymard.com/blog/cart-abandonment-rate">Baymard on cart abandonment</a></p></div></section>'
 def sec(h,p,a,c=''): return f'<section class="band{c}"><div class="in"><h2>{h}</h2><p class="lead">{p}</p>{asks(a)}</div></section>'
 CHECKOUT=('Checkout audit: questions to ask about your own checkout','What can you do to make your checkout easier, faster and simpler? Questions about your data, payment methods, customers and what each part of the page is for.',
 '<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already made their purchase decision. Now, your job is to collect payment with as little friction as possible. Ask yourself, what can I possibly do to make this checkout easier, faster and simpler to use and understand?</p></div></section>'
 +sec('What does your data say?','There’s more than one way to look at a checkout. Your own numbers are a good place to begin.',DATA)
-+sec('How can people pay you?','They’re ready to pay. Can they do it the way they want to?',PAY,' black')
-+sec('What do you know about your customers?','Your numbers show where people leave. They don’t always show why.',VOICE)
-+sec('What is each part there to do?','Every part of your checkout was somebody’s decision. Is it still a good one?',JOB,' black')
-+sec('Try it like a stranger','This is one exercise, not the whole picture. Go through your own checkout as if you’d never seen it.',STRANGER)
-+sec('Does it need to change?','Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.',CHANGE,' black'))
++LEAVE
++sec('How can people pay you?','They’re ready to pay. Can they do it the way they want to?',PAY)
++sec('What do you know about your customers?','Your numbers show where people leave. They don’t always show why.',VOICE,' black')
++sec('What is each part there to do?','Every part of your checkout was somebody’s decision. Is it still a good one?',JOB)
++sec('Try it like a stranger','This is one exercise, not the whole picture. Go through your own checkout as if you’d never seen it.',STRANGER,' black')
++sec('Does it need to change?','Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.',CHANGE))

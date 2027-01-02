@@ -47,6 +47,12 @@ So ask questions that make an owner look at their own store. Don't hand out step
 - Email module: "The confirmation email isn't the end of the relationship. It's the beginning."
 - Tagline he loves, for later use: "Don't hire me to agree with you."
 
+- Checkout Audit page, "Why do people leave?" (Neil's idea, Jan 2, 2027): Baymard's top five reasons, linked. Shipping cost and delivery speed appear only as those two lines, with no shipping advice.
+
+## SEO (Neil, Jan 2, 2027)
+- "Any links like that for SEO purposes should open in a new tab, not navigate away from my site." `structured.py` does this for every outside link.
+- "Everything you build should consider SEO best practices so we don't have to come back and fix later." Run `python3 checks/seo.py` after every change. It must say 0 problems.
+
 ## Look
 - The lobby photo at the top of the homepage, the charcoal, ivory, sage and gold colors, and the serif headlines.
 - Concrete lobby at the top means home. Every other page opens with the green header.

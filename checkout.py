@@ -14,8 +14,8 @@ CHANGE=[('Does anyone use the answer?','Take one box, like the phone number. Who
 ('Does it bother customers, or just you?','How do you know?'),
 ('How many people would notice?','Is this the biggest thing you could work on?'),
 ('How will you know it worked?','See <a href="ab-testing.html">A/B Testing</a> before you call it a win.')]
-CHECKOUT=('Checkout audit: questions to ask about your own checkout','Buy something from your own store on your phone, then answer these questions. Find out where people who were ready to pay get stuck.',
-'<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already said yes. Make the rest quick. Buy something from your own store on your phone.</p></div></section>'
+CHECKOUT=('Checkout audit: questions to ask about your own checkout','Questions to ask about your own checkout. Find out where people who were ready to pay get stuck.',
+'<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already said yes. Make the rest quick.</p></div></section>'
 +'<section class="band"><div class="in"><h2>Ask yourself while you buy</h2><p class="lead">You know your store too well. Try to see it like someone who has never been there.</p>'+asks(BUY)+'</div></section>'
 +'<section class="band black"><div class="in"><h2>Now look at your data</h2><p class="lead">You’re one person on one phone. Your customers may be getting stuck somewhere else.</p>'+asks(DATA)+'</div></section>'
 +'<section class="band"><div class="in"><h2>Does it need to change?</h2><p class="lead">Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.</p>'+asks(CHANGE)+'</div></section>')

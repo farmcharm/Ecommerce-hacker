@@ -1,21 +1,35 @@
 # Checkout guide: questions about the owner's own store, no score and no "do this" (Neil, Jan 1, 2027).
+# Several ways to look at a checkout. Shopping it like a stranger is only one of them (Neil, Jan 2, 2027).
 def asks(a): return '<div class="list asks">'+''.join(f'<div><h3>{q}</h3><p>{p}</p></div>' for q,p in a)+'</div>'
-BUY=[('When did you first see the full total?','Was it what you expected, or a surprise?'),
-('Which box made you stop and think?','Would a stranger know what to type, and why you’re asking?'),
-('Did you have to make an account?','If so, what did you get for it?'),
-('What happened when you made a mistake?','Did the page tell you what to fix? Was everything else still filled in?'),
-('How did you pay?','Did you have to get up and find your wallet?'),
-('Did anything make you want to leave?','Maybe a coupon box, when you didn’t have a code.')]
-DATA=[('Which step do most people leave from?','Is it the same step that bothered you?'),
+DATA=[('Which step do most people leave from?','Has it always been that step, or did something change?'),
 ('Do people on phones finish as often as people on computers?','If not, what’s different about the two?'),
 ('Do new customers finish as often as returning ones?','What do returning customers already know?'),
-('What do people ask you right before they order?','Could the page have answered it?')]
-CHANGE=[('Does anyone use the answer?','Take one box, like the phone number. Who on your team needs it?'),
-('Does it bother customers, or just you?','How do you know?'),
+('Does it depend on where they came from?','Was everyone who got this far ready to buy?')]
+# The payment methods to ask about are Neil's list (Jan 2, 2027).
+PAY=[('Do you offer Apple Pay and Google Pay?','How many of your customers are buying on a phone?'),
+('Do you offer PayPal?','Do customers ask you for it?'),
+('Do you offer Shop Pay?','How many of your customers already use it at other stores?'),
+('Do you offer installments, like Affirm or Klarna?','Is your average order big enough for people to want them? What do they cost you?'),
+('Which one do people use most?','Is that the one they see first?'),
+('What happens when a card is declined?','Do they get a clear message and another way to pay?')]
+VOICE=[('What do people ask you right before they order?','Could the page have answered it?'),
+('What do they complain about right after?','Was it something they missed at checkout?')]
+JOB=[('Who uses each answer you ask for?','Take the phone number. Who on your team needs it?'),
+('What does an account do for the customer?','And what does it do for you?'),
+('What is the coupon box doing?','Is it helping people buy, or sending them off to look for a code?'),
+('What happens after they pay?','Does the last page tell them what comes next?')]
+STRANGER=[('When did you first see the full total?','Was it what you expected, or a surprise?'),
+('What made you stop and think?','Would someone new know what to do there?')]
+CHANGE=[('Does it bother customers, or just you?','How do you know?'),
 ('How many people would notice?','Is this the biggest thing you could work on?'),
+('What could it make worse?','Who likes it the way it is now?'),
 ('How will you know it worked?','See <a href="ab-testing.html">A/B Testing</a> before you call it a win.')]
-CHECKOUT=('Checkout audit: questions to ask about your own checkout','Questions to ask about your own checkout. Find out where people who were ready to pay get stuck.',
+def sec(h,p,a,c=''): return f'<section class="band{c}"><div class="in"><h2>{h}</h2><p class="lead">{p}</p>{asks(a)}</div></section>'
+CHECKOUT=('Checkout audit: questions to ask about your own checkout','There’s more than one way to look at your checkout. Questions about your data, your payment methods, your customers and what each part of the page is there to do.',
 '<section class="band hero page"><div class="in"><h1>The Checkout Audit</h1><p>They already said yes. Make the rest quick.</p></div></section>'
-+'<section class="band"><div class="in"><h2>Ask yourself while you buy</h2><p class="lead">You know your store too well. Try to see it like someone who has never been there.</p>'+asks(BUY)+'</div></section>'
-+'<section class="band black"><div class="in"><h2>Now look at your data</h2><p class="lead">You’re one person on one phone. Your customers may be getting stuck somewhere else.</p>'+asks(DATA)+'</div></section>'
-+'<section class="band"><div class="in"><h2>Does it need to change?</h2><p class="lead">Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.</p>'+asks(CHANGE)+'</div></section>')
++sec('What does your data say?','There’s more than one way to look at a checkout. Your own numbers are a good place to begin.',DATA)
++sec('How can people pay you?','They’re ready to pay. Can they do it the way they want to?',PAY,' black')
++sec('What are customers telling you?','Your numbers show where people leave. They don’t always show why.',VOICE)
++sec('What is each part there to do?','Every part of your checkout was somebody’s decision. Is it still a good one?',JOB,' black')
++sec('Try it like a stranger','This is one exercise, not the whole picture. Go through your own checkout as if you’d never seen it.',STRANGER)
++sec('Does it need to change?','Your checkout can look different from everyone else’s and still work fine. Before you change something, ask these.',CHANGE,' black'))
